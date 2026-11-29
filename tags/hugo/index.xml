@@ -5,24 +5,269 @@
     <link>https://chrismcolvin.com/tags/hugo/</link>
     <description>Recent content in hugo on Chris Colvin &lt;/&gt; Developer &amp; Photographer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Wed, 09 May 2018 00:00:00 +0000</lastBuildDate><atom:link href="https://chrismcolvin.com/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
-    <item>
+    <lastBuildDate>Wed, 09 May 2018 00:00:00 +0000</lastBuildDate><atom:link href="https://chrismcolvin.com/tags/hugo/index.xml" rel="self" type="application/rss+xml" /><item>
       <title>Spinning Up a Hugo Blog - Part 2</title>
       <link>https://chrismcolvin.com/posts/hugo-blog-2/</link>
       <pubDate>Wed, 09 May 2018 00:00:00 +0000</pubDate>
       
       <guid>https://chrismcolvin.com/posts/hugo-blog-2/</guid>
-      <description>Part 2: Installing Hugo Intro Alright, so you’re excited about creating your new website and you’re excited to give Hugo a try.</description>
-    </item>
+      <description>&lt;h2 id=&#34;part-2-installing-hugo&#34; class=&#34;relative group&#34;&gt;Part 2: Installing Hugo &lt;/h2&gt;
+&lt;h3 id=&#34;intro&#34; class=&#34;relative group&#34;&gt;Intro &lt;/h3&gt;
+&lt;p&gt;Alright, so you’re excited about creating your new website and you’re excited to give Hugo a try. Fair enough! Let’s jump right into it!&lt;/p&gt;
+&lt;p&gt;A couple things to note, though, before we get started. If you are looking for the simplest and quickest way to get Hugo up and running, look no further than &lt;a href=&#34;https://gohugo.io/getting-started/quick-start/&#34;&gt;Hugo’s own docs&lt;/a&gt;. They are fairly easy to read, and are great if you’re just looking to get into it as quickly as possible. For me, quick start guide only got me so far, left me with a lot of questions, and didn’t actually work. My goal here is flesh out some of those questions, as well as provides answers for some of the issues I ran into, just in case someone else does.&lt;/p&gt;
+&lt;p&gt;It’s also worth noting that while I work on Windows, macOS, and Linux, I’ve only used Hugo on Linux, so that’s what you’ll see here. If you’ve got another OS, things shouldn’t be too different (depending on what you’ve got installed), and Google should be able to get you to where you need to go.&lt;/p&gt;
+&lt;h3 id=&#34;installation&#34; class=&#34;relative group&#34;&gt;Installation &lt;/h3&gt;
+&lt;p&gt;Installation with Hugo is (mostly) a breeze. Following the instructions on their quick start guide seems to work pretty well, with one caviat that I found-more on that later.&lt;/p&gt;
+&lt;h4 id=&#34;the-terminal&#34; class=&#34;relative group&#34;&gt;The terminal &lt;/h4&gt;
+&lt;p&gt;To start off, open your terminal/console of choice. I use the built-in terminal that comes with Ubuntu, my Linux flavor of choice. Using the built-in terminal on macOS should work just as well, though I believe you need Homebrew installed. Windows users will want to follow the steps mentioned &lt;a href=&#34;https://gohugo.io/getting-started/installing/#windows&#34;&gt;here&lt;/a&gt;. Once you’re in your console, make sure that you’re not in the wrong folder by typing:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;~$ cd
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now, on Linux all you have to do is type:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;~$ sudo apt-get install hugo
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This should do it for Ubuntu/Debian users. Go ahead and follow the instructions in their docs if you’re using a different operating system.&lt;/p&gt;
+&lt;p&gt;Once complete, go ahead and type: &lt;code&gt;hugo version&lt;/code&gt; to double check that the installation worked. It should show something like this:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;hugo-version.png&#34;&gt;
+
+
+
+  
+  
     
-    <item>
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/hugo-version_hu48a712322d0e0822b48cbc4a8024b06b_79508_660x0_resize_box_3.png&#34;
+        alt=&#34;hugo version return&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1530&#34; height=&#34;414&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;h4 id=&#34;the-version-problem&#34; class=&#34;relative group&#34;&gt;The version problem &lt;/h4&gt;
+&lt;p&gt;One of the issues I ran into with Hugo was with installation. Or rather, it was with installing a theme. That in itself is an easy enough task, but if you look at a theme &lt;a href=&#34;https://themes.gohugo.io/&#34;&gt;here&lt;/a&gt;, you’ll see that on the left-hand side, it shows a minimum Hugo version. This is the minimum version of Hugo that you need installed in order to use that particular theme.&lt;/p&gt;
+&lt;p&gt;That’s all well and good, but installing Hugo by following the instructions in their docs should install the latest stable version, so that any theme can be used, right? Wrong. When I installed Hugo using the apt-get command, it installed version 0.16, or something like that. This only allowed me to use a small handful of themes, and there is no way to sort them by minimum version support.&lt;/p&gt;
+&lt;p&gt;After some digging, I found that you can manually install the latest and greatest Hugo version by using the appropriate link from &lt;a href=&#34;https://github.com/gohugoio/hugo/releases&#34;&gt;this page&lt;/a&gt;. This is pretty typical for installing stored on GitHub, but as someone who is fairly new to all of this, it was a bit confusing and frustrating.&lt;/p&gt;
+&lt;p&gt;To do this (again, on Ubuntu Linux), simply right-click the appropriate link, in my case the one that ends with Linux_64bit.deb, and put the following in a fresh console:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;~$ sudo wget https://github.com/gohugoio/hugo/releases/download/v0.37.1/hugo_0.37.1_Linux-64bit.deb
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Obviously replace that long url with the one you just copied. By the way, if you’re like me, you’re probably wondering how to paste something into a terminal. Well, usually it’s ctrl+shift+v. Now that we’ve downloaded the newest release of Hugo, let’s unpack it using the following:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;~$ sudo dpkg -i hugo*.deb
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now, running &lt;code&gt;hugo version&lt;/code&gt; should return the version number that you just installed.&lt;/p&gt;
+&lt;p&gt;If you’re still not seeing the right version of Hugo, I recommend turning to the good people of the internet to help solve the issue, but if you’re on Linux, and you followed all the above steps, you shouldn’t really have any issues.&lt;/p&gt;
+&lt;h3 id=&#34;creating-your-site&#34; class=&#34;relative group&#34;&gt;Creating your site &lt;/h3&gt;
+&lt;p&gt;Now it’s time to create your site. With Hugo, this is very, very easy. It actually only takes a single command. But before we do that, let’s make sure you’re putting that site where you want it!&lt;/p&gt;
+&lt;h4 id=&#34;folder-structure&#34; class=&#34;relative group&#34;&gt;Folder structure &lt;/h4&gt;
+&lt;p&gt;Create a folder where you want the site to be either in a finder/explorer window, or in your console. Either way, you’ll need to navigate to that folder in your console, so I find it’s easier to just &lt;code&gt;mkdir&lt;/code&gt; there. If you’re new to the console and aren’t sure how to navigate, &lt;a href=&#34;https://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything&#34;&gt;here’s a decent resource to get you started&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Keep in mind that when you create your site, it will create it within a folder with the name of… well, whatever you name your site. So, if you’re making a blog site and you want it to be within your Documents/sites folder, just stay in the sites folder. No need to create one called blog.&lt;/p&gt;
+&lt;p&gt;Once you’re inside the folder you want to store the site in, we’ll use the following command:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo new site blog
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Instead of &lt;em&gt;blog&lt;/em&gt;, use whatever name you want to identify your site. This will create a new folder with all of the necessary files. So, if we type &lt;code&gt;ls&lt;/code&gt; you should see your new site folder listed.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;ls-blog.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/ls-blog_hubd110636a864c9629ab3a64d61d45509_54724_660x0_resize_box_3.png&#34;
+        alt=&#34;showing list of files/folders in a terminal window&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;906&#34; height=&#34;414&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;That’s it.&lt;/p&gt;
+&lt;h3 id=&#34;picking--installing-a-theme&#34; class=&#34;relative group&#34;&gt;Picking &amp;amp; installing a theme &lt;/h3&gt;
+&lt;p&gt;For most themes, to install, you’re really just going to clone a GitHub repo into your themes folder. So, first things first, &lt;code&gt;cd&lt;/code&gt; into your site folder. In my case that would be&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;cd blog
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now, go to the &lt;a href=&#34;https://themes.gohugo.io/&#34;&gt;hugo themes site&lt;/a&gt;, and pick one. Remember how I made a big deal about how &lt;code&gt;apt-get install hugo&lt;/code&gt; didn’t install the latest version? That’s because most of these themes will require a much later version of Hugo than what it initially installed.&lt;/p&gt;
+&lt;p&gt;Anyways, pick a theme-I really like Kiss for a super simple blog-and click on the Download button.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;theme-download.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/theme-download_hu35a31ae7195eb8cbb06411fbc266d4de_162878_660x0_resize_box_3.png&#34;
+        alt=&#34;where to download a Hugo theme&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1424&#34; height=&#34;751&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;You’ll want to look for the big green “Clone or Download” button on the themes GitHub page. Click that, and then copy the URL.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;github-copy.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/github-copy_hucadb5ac272d554edd625c85589c5f71e_102862_660x0_resize_box_3.png&#34;
+        alt=&#34;download github button&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1422&#34; height=&#34;750&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Now go back to your console.&lt;/p&gt;
+&lt;p&gt;First, we need to initialize Git in your site folder. It’s pretty simple, just &lt;code&gt;git init&lt;/code&gt;. If you don’t have Git installed, &lt;a href=&#34;https://git-scm.com/&#34;&gt;go ahead and install it first&lt;/a&gt;. Then, we want to tell Git to clone and download the theme files into the appropriate folder. By telling it to put the theme in &lt;code&gt;themes/kiss&lt;/code&gt; it will automatically create the folder for me.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;git submodule add https://github.com/ribice/kiss.git themes/kiss
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Let it do its thing. It should look something like this.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;theme-install.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/theme-install_hu83381b53dfd7e57609e20dd0e57e92f7_176984_660x0_resize_box_3.png&#34;
+        alt=&#34;installing a Hugo theme&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;2054&#34; height=&#34;594&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;h4 id=&#34;setting-the-theme&#34; class=&#34;relative group&#34;&gt;Setting the theme &lt;/h4&gt;
+&lt;p&gt;Once that’s done, you’ve pretty much installed a theme. You’ll need to tell your site to use the theme, especially if you have multiple themes installed (which you can totally do). The first thing you’ll want to do is add the theme to your config.toml file. This is where a lot of basic information for your site will go. Being a .toml file, it’s a sort of database for Hugo to pull information from when it’s building your site later on. Once you’ve downloaded and decided on a theme, go ahead and add it to your config.toml file: &lt;code&gt;theme = &amp;quot;themeName&amp;quot;&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;If you’ve installed multiple themes, and you want to try some different ones, you can use &lt;code&gt;-t&lt;/code&gt; to tell Hugo which theme to use when building your site. In a bit, we’ll go over how to view your site on Hugo’s built-in local server, which is a great way to view and try different themes locally.&lt;/p&gt;
+&lt;h3 id=&#34;adding-some-content&#34; class=&#34;relative group&#34;&gt;Adding some content &lt;/h3&gt;
+&lt;p&gt;Right now, you’ve got a site with a theme, but nothing else. Let’s make a new blog post to test out how the site looks.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo new posts/test.md
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This tells Hugo to create a new post called test.md. .md files are Markdown files. Markdown is a great way to quickly and easily write content for the web. It has it’s own, simple, syntax, and then Hugo will spit that out at HTML in your site files. It’s worth &lt;a href=&#34;https://daringfireball.net/projects/markdown/syntax&#34;&gt;learning a bit of Markdown&lt;/a&gt; to make writing your posts easy (and honestly quite fun).&lt;/p&gt;
+&lt;p&gt;Go ahead and open your new Markdown file in your favorite text editor. It will be in the posts folder within your site folder. The first thing you’ll see is a bit of metadata that Hugo automatically added to the top of the file. For now, let’s just leave that as-is.&lt;/p&gt;
+&lt;p&gt;Go ahead and add some text underneath that metadata-after the second set of dashes-and then save the file.&lt;/p&gt;
+&lt;p&gt;Congrats! You just added some content to your site!&lt;/p&gt;
+&lt;h3 id=&#34;viewing-the-site-locally-using-the-hugo-server&#34; class=&#34;relative group&#34;&gt;Viewing the site locally using the Hugo server &lt;/h3&gt;
+&lt;p&gt;Head back over to your console, and make sure that you’re in your site folder. If you’ve done everything the way I’ve described, you should already be there, but it never hurts to make sure. Whenever you’re working on your site, and you want to view it in the broswer locally, you’ll use the Hugo server. This is the built-in local server that comes with Hugo, and it makes it super easy to build and view your site with one simple command.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo server
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;That’s it.&lt;/p&gt;
+&lt;p&gt;Now you can go to &lt;a href=&#34;http://localhost:1313/&#34;&gt;http://localhost:1313/&lt;/a&gt; to view your site. However, if you left the metadata on your test.md file alone, you’re probably not seeing that post. That’s because Hugo creates a new post as a draft by default, and running the server normally will ignore drafts. To see your drafts as well, all you have to do is add &lt;code&gt;-D&lt;/code&gt; after the server command. First, cancel the current instance of the server using ctrl+c. Then:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo server -D
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now you should be able to refresh the site and see your post! It will likely say “:Draft” after it, letting you know that it’s a draft.&lt;/p&gt;
+&lt;p&gt;To view your site with different themes, simply do like this:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo server -t themeName
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Fun fact: Hugo server has an auto-refresh feature, so if you make a change to your posts while it’s running, your changes will appear as soon as you save the file. No need to refresh! It’s pretty great, but I have had instances when I needed to refresh the page a few times to see a bigger styling change or the like.&lt;/p&gt;
+&lt;h3 id=&#34;go-have-fun&#34; class=&#34;relative group&#34;&gt;Go Have Fun! &lt;/h3&gt;
+&lt;p&gt;From here, go ahead and play around! If you want to do something specific with the site, &lt;a href=&#34;https://gohugo.io/documentation/&#34;&gt;Hugo’s own docs&lt;/a&gt; are a great resource, but there are plenty of people out there who know what they’re doing, and more than willing to help.&lt;/p&gt;
+&lt;h3 id=&#34;hosting-your-hugo-site-online&#34; class=&#34;relative group&#34;&gt;Hosting Your Hugo Site Online &lt;/h3&gt;
+&lt;p&gt;Simply run the &lt;code&gt;hugo&lt;/code&gt; command within in your site folder to build the site. This will create a folder called &lt;em&gt;public&lt;/em&gt;, which contains all the normal site files in .html, .css, etc.&lt;/p&gt;
+&lt;p&gt;There are various ways to host a Hugo site. I personally host mine on &lt;a href=&#34;https://pages.github.com/&#34;&gt;GitHub Pages&lt;/a&gt;. I found &lt;a href=&#34;https://github.com/whipperstacker/blog/blob/master/content/post/deploying-a-hugo-site-to-github-pages.md&#34;&gt;this guide&lt;/a&gt; to be extremely helpful for getting that working (along with a lot of trial and error). You could upload files via ftp. Whatever you feel comfortable with.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;I hope that you’re finding as much joy in building with Hugo as I have. It’s allowed me to quickly, easily, and enjoyably build static websites, even on a busy schedule. I can’t wait to build something else!&lt;/p&gt;
+</description>
+    </item><item>
       <title>Spinning Up a Hugo Blog - Part 1</title>
       <link>https://chrismcolvin.com/posts/hugo-blog/</link>
       <pubDate>Tue, 17 Apr 2018 00:00:00 +0000</pubDate>
       
       <guid>https://chrismcolvin.com/posts/hugo-blog/</guid>
-      <description>Or, How I Made This Blog I’ve thought about creating a blog for a while now, but was always hesitant.</description>
-    </item>
+      <description>&lt;h2 id=&#34;or-how-i-made-this-blog&#34; class=&#34;relative group&#34;&gt;Or, How I Made This Blog &lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;hugo-blog-1.jpg&#34;&gt;
+
+
+
+  
+  
     
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog/hugo-blog-1_huebbfad1edfa8e198fe68a27ac6a615ca_59407_660x0_resize_q75_box.jpg&#34;
+        alt=&#34;A computer screen with HTML code on it&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1280&#34; height=&#34;720&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I’ve thought about creating a blog for a while now, but was always hesitant. For one reason or another, I just didn’t feel like I &lt;em&gt;should&lt;/em&gt;. This was of course silly, especially given the number of articles out there that make it clear, the best way to start a blog is to &lt;strong&gt;start one&lt;/strong&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;choosing-a-tech-stack&#34; class=&#34;relative group&#34;&gt;Choosing a tech stack &lt;/h3&gt;
+&lt;p&gt;One of the main reasons I never started one was because I wanted to make a blog site that was custom, easy to use, and fast. In the past, any sites I’ve made have been made completely static using good ‘ol HTML &amp;amp; CSS. Somewhat recently, however, I had to get used to the idea of using WordPress for my new job. Not only did I discover that WordPress isn’t as terrible as I always imagined, it can be kind of fun! But that didn’t change my mind about using it for a blog-it’s just too heavy for something so simple.&lt;/p&gt;
+&lt;p&gt;For a while I thought my only options were to manually create, organize, and style my pages, or to use some sort of templating tool. A blog didn’t seem like it was worth the work of doing everything manually, and I was too lacking in web dev finesse to want to mess with template systems or the like.&lt;/p&gt;
+&lt;h3 id=&#34;learning-about-static-site-generators&#34; class=&#34;relative group&#34;&gt;Learning about static site generators &lt;/h3&gt;
+&lt;p&gt;I’ve been listening to &lt;a href=&#34;http://shoptalkshow.com/&#34;&gt;The Shop Talk Show&lt;/a&gt; for a while now, and there was one episode where &lt;a href=&#34;https://daverupert.com/&#34;&gt;Dave Rupert&lt;/a&gt; was talking about this thing that could make static websites by just running a few commands in a console. This was well before I had spent much time in a console, but that sounded cool! It also sounded like exactly what I’d want to use for a simple blog. (Only) a couple of years later, and I decided to give it a try.&lt;/p&gt;
+&lt;p&gt;If you are a listener of that wonderful podcast, or you’ve spent more than a few months in the web dev community, you can probably guess what I’m talking about. It is, of course, &lt;a href=&#34;https://jekyllrb.com/&#34;&gt;Jekyll&lt;/a&gt;. If you didn’t know that, or don’t know much about it, Jekyll is what is called a static site generator. Basically, a static site generator is a program that uses a database to take a bunch of random (well, not really) files and smash them together into a fully functional website. Jekyll is likely the most well known and loved static site generator out there today.&lt;/p&gt;
+&lt;p&gt;However, even Jekyll turned out to be more complicated than what I wanted. Jekyll is very, very cool, and is surprisingly good at scaling to different needs. And while there are certainly easier ways of getting a site up and running &lt;em&gt;with&lt;/em&gt; Jekyll, I’ve found myself more and more enjoying my time in the console, and wanted to be able to do things quickly and easily there, without having to spend hours learning, installing dependencies, troubleshooting, etc.&lt;/p&gt;
+&lt;h3 id=&#34;finding-hugo&#34; class=&#34;relative group&#34;&gt;Finding Hugo &lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;hugo-logo.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog/hugo-logo_hu6dbd920096b854ed3b15bd1cc331c072_31984_660x0_resize_box_3.png&#34;
+        alt=&#34;Hugo Logo&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1200&#34; height=&#34;314&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;After a bit of searching around, I came across &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt;. Hugo is also a static site generator, but it’s a bit… lighter. After a bit of research this seemed like the perfect option for me and my new blog. It’s extremely easy to install, run, and works quite well with &lt;a href=&#34;https://pages.github.com/&#34;&gt;Github Pages&lt;/a&gt;, which is what I wanted to use to host my blog. Getting the blog live on Pages was far and away more difficult than building a site with Hugo, and you really only to set it up once to get things working. Now, all I really need to do is write a post using beautiful &lt;a href=&#34;https://daringfireball.net/projects/markdown/&#34;&gt;Markdown&lt;/a&gt;, and push to Github. That’s. It.&lt;/p&gt;
+&lt;p&gt;So, here we are, Hugo + Github Pages (and a custom domain) and I’ve got my ideal blogging solution that will allow me to expand a bit here and there as I go, without having to really worry about much else.&lt;/p&gt;
+&lt;h2 id=&#34;part-2&#34; class=&#34;relative group&#34;&gt;Part 2 &lt;/h2&gt;
+&lt;p&gt;Join me in &lt;a href=&#34;https://chrismcolvin.com/posts/hugo-blog-2&#34;&gt;Part 2&lt;/a&gt; to see how to install and get started with Hugo.&lt;/p&gt;
+</description>
+    </item>
   </channel>
 </rss>

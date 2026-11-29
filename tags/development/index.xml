@@ -5,51 +5,535 @@
     <link>https://chrismcolvin.com/tags/development/</link>
     <description>Recent content in development on Chris Colvin &lt;/&gt; Developer &amp; Photographer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Sun, 09 Feb 2025 00:09:41 -0400</lastBuildDate><atom:link href="https://chrismcolvin.com/tags/development/index.xml" rel="self" type="application/rss+xml" />
-    <item>
+    <lastBuildDate>Sun, 09 Feb 2025 00:09:41 -0400</lastBuildDate><atom:link href="https://chrismcolvin.com/tags/development/index.xml" rel="self" type="application/rss+xml" /><item>
       <title>Let&#39;s Talk About Readable Code</title>
       <link>https://chrismcolvin.com/posts/readable-code/</link>
       <pubDate>Sun, 09 Feb 2025 00:09:41 -0400</pubDate>
       
       <guid>https://chrismcolvin.com/posts/readable-code/</guid>
-      <description>When I first started in web development, if someone told me that making my code readable was important, I would have thought two things: 1.</description>
-    </item>
+      <description>&lt;p&gt;
+
+
+
+  
+  
     
-    <item>
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/readable-code/featured-image_hu578f7adce1fb9c39a72cb5217d20cfe7_172699_660x0_resize_q75_box.jpg&#34;
+        alt=&#34;a cyberpunk styled scene in a parking ramp with satellite antennas on the concrete&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1920&#34; height=&#34;640&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/p&gt;
+&lt;p&gt;When I first started in web development, if someone told me that making my code readable was important, I would have thought two things: 1. duh, and 2. that only applies in team settings, which didn&amp;rsquo;t apply to me at the time. But, after working in front-end development environments for nearly a decade now, I&amp;rsquo;ve learned that writing readable code is no simple thing. I&amp;rsquo;ve also learned how frustrating it can be when you or a co-worker fail to do it correctly, if at all.&lt;/p&gt;
+&lt;p&gt;So what is readable code, how do we write it, and is it necessary all the time?&lt;/p&gt;
+&lt;h2 id=&#34;disclaimer&#34; class=&#34;relative group&#34;&gt;Disclaimer &lt;/h2&gt;
+&lt;p&gt;First things first: these are my own opinions and you and/or your team should discuss what works best for you. These are by no means hard-and-fast rules that you yourself should follow,  but rather my own observations from my years working in the field. Feel free to tell me all the ways I&amp;rsquo;m wrong &lt;a href=&#34;mailto:chris@chrismcolvin.com&#34;&gt;in an email&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;what-is-readable-code&#34; class=&#34;relative group&#34;&gt;What is Readable Code? &lt;/h2&gt;
+&lt;p&gt;Simply put, readable code is code that anyone can jump into and navigate, edit, and maintain without having to decipher the developer&amp;rsquo;s original intent.&lt;/p&gt;
+&lt;p&gt;Here&amp;rsquo;s an example: Your team has hired a new developer with great JS chops, but they&amp;rsquo;ve never used the framework your team is using for a particular project. They&amp;rsquo;ve glanced over the docs for the framework and have a basic understanding of it. How quickly will they be able to get into that project and make changes that A. work well within the system you&amp;rsquo;ve already built, and B. don&amp;rsquo;t break stuff? If the code was written to be readable, they should have no problem figuring out what each bit of code is doing, make their changes where necessary, and ensure that everything works as expected afterwards.&lt;/p&gt;
+&lt;p&gt;Hopefully, they know how to make their code readable, too, which will make sure the next developer isn&amp;rsquo;t caught off-guard with new code to decipher. Let&amp;rsquo;s look at some basics on how to do it.&lt;/p&gt;
+&lt;h2 id=&#34;how-to-make-code-readable&#34; class=&#34;relative group&#34;&gt;How To Make Code Readable &lt;/h2&gt;
+&lt;h3 id=&#34;comments&#34; class=&#34;relative group&#34;&gt;Comments &lt;/h3&gt;
+&lt;p&gt;Comments are the quickest and possibly the &lt;em&gt;most&lt;/em&gt; effective way to make your code more readable. And yet, they&amp;rsquo;re one of the most frequently neglected methods.&lt;/p&gt;
+&lt;p&gt;I think as developers we have a tendency to try to solve problems as quickly as possible, which often means jumping into the code before anything else. We just want to get a few lines down to get the idea started! Often, this leads to writing dozens of lines before adding a single comment, leading to us wanting to finish what we&amp;rsquo;ve started before considering whether it is the best solution or how it fits into the bigger picture. And, of course we always intend to go back to add those comments, right?&lt;/p&gt;
+&lt;p&gt;Not always. Here&amp;rsquo;s something to try: Comment out your core functionality before you even write any code. Think of it as an index and outline for the code you&amp;rsquo;re about to write. Not only will this make adding clear, concise comments throughout the code easier, but it will help you think through the problem before starting on a solution, which can help you come to better solutions. Win win!&lt;/p&gt;
+&lt;h4 id=&#34;examples&#34; class=&#34;relative group&#34;&gt;Examples &lt;/h4&gt;
+&lt;p&gt;Let&amp;rsquo;s look at a couple of examples.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CSS&lt;/strong&gt;&lt;br&gt;
+Let&amp;rsquo;s say you need to write some CSS for a little &amp;lsquo;About Me&amp;rsquo; style card. You&amp;rsquo;ll have an image at the top, a title of the person&amp;rsquo;s name, and a short blurb about them. Throw some comments in&amp;hellip; Something like this.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Start About Me Card */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Container Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Image Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Title Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Bio Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* End About Me Card */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Now, we have already added some comments telling other developers what each section of the stylesheet will address, and we also have an outline for each part that we need to write styles for.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s put some styles in there.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Start About Me Card */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Container Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;background-color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mh&#34;&gt;#f8f8f8&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;border-radius&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mf&#34;&gt;.5&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;em&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;padding&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;12&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;px&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Image Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;img&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;border-radius&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mf&#34;&gt;.25&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;em&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;width&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;80&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;%&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;height&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;auto&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Title Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;h2&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mh&#34;&gt;#121212&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;sans-serif&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;font-size&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;rem&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Bio Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;p&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mh&#34;&gt;#121212&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;sans-serif&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;font-size&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;rem&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* End About Me Card */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;But, let&amp;rsquo;s say there was something more specific the design team wanted to add after you got started, and you want to make sure other developers were aware of where that&amp;rsquo;s added. Let&amp;rsquo;s say there was one card that needed a special animation on it. It can be helpful to add a comment saying what the animation does and where the keyframes can be found, should they need updated.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Start About Me Card */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Container Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;background-color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mh&#34;&gt;#f8f8f8&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;border-radius&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mf&#34;&gt;.5&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;em&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;padding&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;12&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;px&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Featured cards get &amp;#39;fade-in&amp;#39; animation */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;featured&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;animation&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;fade-in&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;s&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;forwards&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Image Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;img&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;border-radius&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mf&#34;&gt;.25&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;em&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;width&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;80&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;%&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;height&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;auto&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Title Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;h2&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mh&#34;&gt;#121212&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;sans-serif&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;font-size&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;rem&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Bio Styles */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;card&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;p&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mh&#34;&gt;#121212&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;sans-serif&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;font-size&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;rem&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* End About Me Card */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Now, we have context on what&amp;rsquo;s being done to cards with the class &lt;code&gt;featured&lt;/code&gt; and what animation keyframes to look for if we want to change it.&lt;/p&gt;
+&lt;p&gt;Certainly, with most teams, CSS won&amp;rsquo;t need to be commented out in quite that level of detail, but I think it&amp;rsquo;s good to default to at least one comment per section or module of whatever you&amp;rsquo;re working on, along with an index at the top of the stylesheet, so team members can at least orient themselves within the stylesheet at a glance.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;JS&lt;/strong&gt;&lt;br&gt;
+JavaScript, or any scripting language, requires more detail to ensure that developers not only know what a function is for at a glance, but also what each part is doing.&lt;/p&gt;
+&lt;p&gt;Here&amp;rsquo;s a quick example of how I might comment out a function that applies an &lt;code&gt;active&lt;/code&gt; class when an element is clicked.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;// Add &amp;#39;active&amp;#39; class to element when clicked
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;// CC - 2.6.25
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;&lt;/span&gt;&lt;span class=&#34;kd&#34;&gt;function&lt;/span&gt; &lt;span class=&#34;nx&#34;&gt;addActive&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;()&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;kr&#34;&gt;const&lt;/span&gt; &lt;span class=&#34;nx&#34;&gt;element&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;document&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;querySelector&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;.element&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;c1&#34;&gt;// If the element exists...
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;&lt;/span&gt;	&lt;span class=&#34;k&#34;&gt;if&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;element&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;		&lt;span class=&#34;c1&#34;&gt;// When the element is clicked
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;&lt;/span&gt;		&lt;span class=&#34;nx&#34;&gt;element&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;addEventListener&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;click&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;kd&#34;&gt;function&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;()&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;			&lt;span class=&#34;c1&#34;&gt;// Add the &amp;#39;active&amp;#39; class
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;&lt;/span&gt;			&lt;span class=&#34;nx&#34;&gt;element&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;classList&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;add&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;active&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;		&lt;span class=&#34;p&#34;&gt;})&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The purpose of each part of the function is now clearly described. Easy! Notice how I also included my initials and the date. This can be helpful for other developers to know who added something and when, which can add helpful context should something stop working later on.&lt;/p&gt;
+&lt;p&gt;But, comments aren&amp;rsquo;t the only way to make your code more readable.&lt;/p&gt;
+&lt;h3 id=&#34;naming-conventions&#34; class=&#34;relative group&#34;&gt;Naming Conventions &lt;/h3&gt;
+&lt;p&gt;A lot of people have a lot of strong feelings about how to name CSS classes, IDs, function names, etc. But, at the end of the day, what matters is that you and your team are on the same page about how and what to name these things.&lt;/p&gt;
+&lt;p&gt;That said, it&amp;rsquo;s my opinion that names should:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Be Descriptive&lt;/strong&gt; - whether a function name, variable name, or a CSS class name, the name should describe the contents. For example, if the class is for a heading, consider adding &amp;lsquo;heading&amp;rsquo; in the name.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Follow a System&lt;/strong&gt; - talk with your team about establishing a system for naming things. For example, you could say that all CSS classes should start with your company abbreviation followed by an underscore, the module name, then something more specific.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;cc_bio-card_image&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;width&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;100&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;%&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;height&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;auto&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;&lt;strong&gt;Follow Known Conventions&lt;/strong&gt; - for example, it&amp;rsquo;s common practice for PHP variables to be in &lt;a href=&#34;https://en.wikipedia.org/wiki/Camel_case&#34;&gt;camel case&lt;/a&gt;, or for CSS class names to use dashes and underscores. Knowing and following these conventions can help keep code readable by not subverting expectations.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;use-simple-code&#34; class=&#34;relative group&#34;&gt;Use Simple Code &lt;/h3&gt;
+&lt;p&gt;As developers, we love a shorthand. It keeps code clean, reduces overall file size, and it just feels cool to write. But, it can often come at a cost in terms of readability.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s look at a pretty common, super simple JS example. Look at the two following scripts and think about which is easier to read at a glance.&lt;/p&gt;
+&lt;p&gt;Example one:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kd&#34;&gt;let&lt;/span&gt; &lt;span class=&#34;nx&#34;&gt;fontColor&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;nx&#34;&gt;isBlue&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;?&lt;/span&gt; &lt;span class=&#34;s1&#34;&gt;&amp;#39;blue&amp;#39;&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;s1&#34;&gt;&amp;#39;orange&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Example two:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kd&#34;&gt;let&lt;/span&gt; &lt;span class=&#34;nx&#34;&gt;fontColor&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s1&#34;&gt;&amp;#39;&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;isBlue&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;nx&#34;&gt;fontColor&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s1&#34;&gt;&amp;#39;blue&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;else&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;nx&#34;&gt;fontColor&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s1&#34;&gt;&amp;#39;orange&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Quite a bit easier to understand the second one at a glance, right? Now think about how this effect would multiply across a whole project! Personally, I&amp;rsquo;d rather write the second and use tools to minify my code for production, but your team needs to consider and agree on the pluses and minuses of these types of trade offs.&lt;/p&gt;
+&lt;p&gt;Now, obviously good comments will help make the first example easier to understand, but having both is great, too.&lt;/p&gt;
+&lt;h3 id=&#34;indentation--formatting&#34; class=&#34;relative group&#34;&gt;Indentation &amp;amp; Formatting &lt;/h3&gt;
+&lt;p&gt;Similar to naming conventions, how your code is formatted can impact how readable your code is. While there are various methodologies for pretty much any language in terms of where to put indents, spaces, etc. the important thing here is to be consistent, as not doing so makes your code less predictable.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s look at a couple of CSS declarations:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;class-one&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mh&#34;&gt;#fff&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;text-decoration&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;underline&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;cursor&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;pointer&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;class-two&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;class-three&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;margin-right&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;em&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;padding&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;5&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;%&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Technically, this is valid CSS, but I think we can all agree that this is A. quite ugly, and B. not quick to read. That is, in part, because it&amp;rsquo;s inconsistent.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s clean it up.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;class-one&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mh&#34;&gt;#fff&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;cursor&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;pointer&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;text-decoration&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;underline&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;class-two&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;class-three&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;margin-right&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;em&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;	&lt;span class=&#34;k&#34;&gt;padding&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;5&lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;%&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Looks much better! And, it has the bonus of being much more predictable, and therefore readable.&lt;/p&gt;
+&lt;p&gt;Now that we&amp;rsquo;ve covered why writing readable code matters and a bit about how to write it, let&amp;rsquo;s answer the question: is it always necessary?&lt;/p&gt;
+&lt;h2 id=&#34;when-is-it-necessary&#34; class=&#34;relative group&#34;&gt;When Is It Necessary? &lt;/h2&gt;
+&lt;h3 id=&#34;on-a-team&#34; class=&#34;relative group&#34;&gt;On a Team &lt;/h3&gt;
+&lt;p&gt;Here&amp;rsquo;s the thing&amp;hellip; As I stated from the beginning, you&amp;rsquo;ll need to discuss with your team how you want to format your code and when it&amp;rsquo;s necessary. If you decide you want to write your code one way, but your team another, that&amp;rsquo;s just asking for trouble. It&amp;rsquo;s worth setting up a meeting for this kind of stuff and all getting on the same page, if you haven&amp;rsquo;t already.&lt;/p&gt;
+&lt;p&gt;I know that I don&amp;rsquo;t always follow through with writing the best code possible, but I do try to at least meet the standards that my team has set, and will do more to improve on top of that if time allows.&lt;/p&gt;
+&lt;p&gt;But, what if you&amp;rsquo;re working on a personal project or just writing something you know only you will be working on?&lt;/p&gt;
+&lt;h3 id=&#34;without-a-team&#34; class=&#34;relative group&#34;&gt;Without a Team &lt;/h3&gt;
+&lt;p&gt;At that point, it&amp;rsquo;s really your choice, but I&amp;rsquo;d ask you to consider a few things:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Would it be good practice to ensure your code is readable, even if you&amp;rsquo;re the only one reading it?&lt;/li&gt;
+&lt;li&gt;Will you benefit in the future by making sure your code is readable?&lt;/li&gt;
+&lt;li&gt;How can you be so sure that no one else will use or edit this code in the future?&lt;/li&gt;
+&lt;li&gt;Will this code ever be seen by a potential employer or colleague?&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;For me, I find that striking a good balance on personal projects is a good approach. I don&amp;rsquo;t need things to be perfect, but I&amp;rsquo;d like my code to be pretty clean and readable, even if just for myself.&lt;/p&gt;
+&lt;h2 id=&#34;closing&#34; class=&#34;relative group&#34;&gt;Closing &lt;/h2&gt;
+&lt;p&gt;I hope you&amp;rsquo;ve learned a bit reading this article, and that it&amp;rsquo;s either kindled a newfound appreciation for writing readable code, or provided new ideas on how you can improve your code moving forward. If you have any feedback or suggestions for me, feel free to let me know&amp;hellip; And then go build something!&lt;/p&gt;
+</description>
+    </item><item>
       <title>To Start, Forget Everything You Know</title>
       <link>https://chrismcolvin.com/posts/forget-everything/</link>
       <pubDate>Tue, 20 Feb 2024 20:06:33 -0500</pubDate>
       
       <guid>https://chrismcolvin.com/posts/forget-everything/</guid>
-      <description>Today, I needed to do something at work that I hadn&amp;rsquo;t done in years.</description>
-    </item>
-    
-    <item>
+      <description>&lt;p&gt;Today, I needed to do something at work that I hadn&amp;rsquo;t done in years. And, while I thought I remembered how to do what I needed to do&amp;ndash;I&amp;rsquo;d done it before, after all&amp;ndash;I really didn&amp;rsquo;t. I needed to forget everything, to remember how to do what I needed to do.&lt;/p&gt;
+&lt;div style=&#34;width:100%;height:0;padding-bottom:52%;position:relative;&#34;&gt;&lt;iframe src=&#34;https://giphy.com/embed/fMvvwdTWamlA4&#34; width=&#34;100%&#34; height=&#34;100%&#34; style=&#34;position:absolute&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/what-kids-sweet-fMvvwdTWamlA4&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Oh, am I not making sense? Hear me out.&lt;/p&gt;
+&lt;h2 id=&#34;your-memory-isnt-as-good-as-you-think-it-is&#34; class=&#34;relative group&#34;&gt;Your Memory Isn&amp;rsquo;t As Good As You Think It Is &lt;/h2&gt;
+&lt;p&gt;But, &lt;a href=&#34;https://www.scientificamerican.com/article/our-memory-is-even-better-than-experts-thought/&#34;&gt;it&amp;rsquo;s also really good&lt;/a&gt;? Basically, we&amp;rsquo;re pretty good at remembering stuff from a few days ago, but not necessarily a few years ago. Makes sense, right? But we often &lt;em&gt;think&lt;/em&gt; we remember details and experiences that we don&amp;rsquo;t, or we get meaningful details mixed up with another, &lt;a href=&#34;https://www.independent.co.uk/news/science/memories-unreliable-science-brain-false-memory-remembering-a8687296.html&#34;&gt;more recent&lt;/a&gt; memory.&lt;/p&gt;
+&lt;p&gt;So, when I sat down to tackle today&amp;rsquo;s task and thought I was good to go, I was frustrated at how quickly I proved myself wrong. Not only did I not remember as much as I thought I did, but I&amp;rsquo;d forgotten that the methods I was trying to use I had learned for a specific, and different, application.&lt;/p&gt;
+&lt;p&gt;On top of the challenge of overestimating my own memory&amp;hellip;&lt;/p&gt;
+&lt;h2 id=&#34;things-change&#34; class=&#34;relative group&#34;&gt;Things Change &lt;/h2&gt;
+&lt;p&gt;The way we did things just a few years ago might not work anymore. The tools we use may have seen updates or been replaced altogether. This can be frustrating in the short term, but these changes and improvements usually lead to better workflows if you take the time to learn them.&lt;/p&gt;
+&lt;p&gt;Of course, to keep up with change, sometimes you need to&amp;hellip;&lt;/p&gt;
+&lt;h2 id=&#34;forget-what-you-know&#34; class=&#34;relative group&#34;&gt;Forget What You Know &lt;/h2&gt;
+&lt;p&gt;And start learning again.&lt;/p&gt;
+&lt;div style=&#34;width:100%;height:0;padding-bottom:72%;position:relative;&#34;&gt;&lt;iframe src=&#34;https://giphy.com/embed/WTvdU5fUOPtfAXr9Xb&#34; width=&#34;100%&#34; height=&#34;100%&#34; style=&#34;position:absolute&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/retro-retrowave-vhs-aesthetic-WTvdU5fUOPtfAXr9Xb&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I banged away on my keyboard for a while, trying to figure out why the old way I did something wasn&amp;rsquo;t working. Turns out, there were multiple reasons! And, as is often the case, I solved the problem by ignoring what I thought I knew, and &lt;a href=&#34;https://tobexkee.hashnode.dev/why-you-should-always-read-the-docs&#34;&gt;reading the&lt;/a&gt; &lt;a href=&#34;https://www.advancedcustomfields.com/resources/&#34;&gt;docs&lt;/a&gt;. It took a few minutes of reading and scrolling&amp;hellip; I even stripped out most of my code and basically started from scratch. But now, I have a solid base built on updated code, and the path forward is more clear. I can do my job better.&lt;/p&gt;
+&lt;p&gt;Next time I find myself picking something up after years or even just months after its last use, I&amp;rsquo;m going to start by forgetting everything. I bet I&amp;rsquo;ll make something better.&lt;/p&gt;
+</description>
+    </item><item>
       <title>5 Things I’ve Learned About FlexBox</title>
       <link>https://chrismcolvin.com/posts/flexbox/</link>
       <pubDate>Wed, 21 Sep 2022 17:56:08 -0400</pubDate>
       
       <guid>https://chrismcolvin.com/posts/flexbox/</guid>
-      <description>At this point, I think we’ve all—those of us in the web development or web design world, at least—heard of a little thing called FlexBox.</description>
-    </item>
-    
-    <item>
+      <description>&lt;p&gt;At this point, I think we’ve all—those of us in the web development or web design world, at least—heard of a little thing called &lt;a href=&#34;https://www.w3schools.com/csS/css3_flexbox.asp&#34;&gt;FlexBox&lt;/a&gt;. If you’ve been hiding under a rock, however, FlexBox is a new(ish) way to create layouts in CSS.&lt;/p&gt;
+&lt;p&gt;Today I’m going to share some things I’ve learned about FlexBox since it has become usable in all mainstream and evergreen browsers.&lt;/p&gt;
+&lt;h2 id=&#34;1-flexbox-isnt-a-one-stop-fix&#34; class=&#34;relative group&#34;&gt;1. FlexBox isn’t a one stop fix &lt;/h2&gt;
+&lt;p&gt;Need some columns? Use FlexBox. Need to center something? Use FlexBox. Need to make two columns the same height? Use FlexBox. Truly, FlexBox can be used for so many things today that used to require sloppy CSS or even JavaScript.&lt;/p&gt;
+&lt;p&gt;But that doesn’t mean that you can use it for everything, or that it solves every problem. Even with the high level of awesome that FlexBox is, it just won’t always do what you need to do.&lt;/p&gt;
+&lt;p&gt;Just be prepared to use other tools if needed. Grid can be very useful and, yes, I even still use floats sometimes!&lt;/p&gt;
+&lt;h2 id=&#34;2-you-can-use-flexbox-and-grid-together&#34; class=&#34;relative group&#34;&gt;2. You can use FlexBox and Grid together &lt;/h2&gt;
+&lt;p&gt;FlexBox and Grid are not the same thing. They share a few similarities and can often be used to accomplish the same goals, but there are occasions where you may want to use both. And you should feel just fine doing so!&lt;/p&gt;
+&lt;p&gt;They are both great tools, so use whichever one serves your specific needs best, even if that’s both at the same time.&lt;/p&gt;
+&lt;h2 id=&#34;3-still-use-autoprefixer&#34; class=&#34;relative group&#34;&gt;3. (Still) use AutoPrefixer &lt;/h2&gt;
+&lt;p&gt;FlexBox (and Grid) has great support in evergreen browsers. So great that at this point, &lt;a href=&#34;https://caniuse.com/flexbox&#34;&gt;there’s really no point in &lt;em&gt;not&lt;/em&gt; using it&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;But that doesn’t mean you shouldn’t use prefixes. I’d still recommend them for FlexBox, and running your code through an AutoPrefixer is pretty simple. Chances are you’ll catch some other styles that needed it anyways.&lt;/p&gt;
+&lt;h2 id=&#34;4-youll-still-need-to-do-some-maths&#34; class=&#34;relative group&#34;&gt;4. You’ll still need to do some maths &lt;/h2&gt;
+&lt;p&gt;Want five columns in that row? Cool! FlexBox can do that! Want each column to be a specific width? Awesome! FlexBox can do that! Want gaps between those columns! Cool… But let’s not get too… Oh, you want to get crazy with the margins and paddings and…&lt;/p&gt;
+&lt;p&gt;Okay, so in a perfect project you’ll be able to plan things out in a way where no math is going to be necessary on your end. But let’s be honest, most projects aren’t perfect. Or, if you’re like me, you’re frequently working on sites you didn’t develop or sites that were built before FlexBox was viable.&lt;/p&gt;
+&lt;p&gt;In these cases, you may still have to pull out the old calculator.&lt;/p&gt;
+&lt;h2 id=&#34;5-you-dont-have-to-use-it&#34; class=&#34;relative group&#34;&gt;5. You don’t &lt;em&gt;have&lt;/em&gt; to use it! &lt;/h2&gt;
+&lt;p&gt;Most developers today would say that you’re insane &lt;em&gt;not&lt;/em&gt; to use FlexBox, and I’ll admit that I’m one of them! But I also don’t &lt;em&gt;really&lt;/em&gt; care if you don’t. As a WordPress Developer, I’ve seen a &lt;em&gt;vast&lt;/em&gt; array of styling techniques and, despite the popularity of newer techniques, the old ones usually still work.&lt;/p&gt;
+&lt;h2 id=&#34;conclusion&#34; class=&#34;relative group&#34;&gt;Conclusion &lt;/h2&gt;
+&lt;p&gt;In the end, FlexBox is just another tool in the shed. How, when, and why you use it don’t &lt;em&gt;really&lt;/em&gt; matter if the end product is there. Just be mindful of what your needs actually are and to ensure that your code is readable and easy to maintain. The rest is icing on the cake.&lt;/p&gt;
+&lt;p&gt;Besides, who doesn’t love doing some layouts in tables once in a while (just kidding).&lt;/p&gt;
+</description>
+    </item><item>
       <title>Spinning Up a Hugo Blog - Part 2</title>
       <link>https://chrismcolvin.com/posts/hugo-blog-2/</link>
       <pubDate>Wed, 09 May 2018 00:00:00 +0000</pubDate>
       
       <guid>https://chrismcolvin.com/posts/hugo-blog-2/</guid>
-      <description>Part 2: Installing Hugo Intro Alright, so you’re excited about creating your new website and you’re excited to give Hugo a try.</description>
-    </item>
+      <description>&lt;h2 id=&#34;part-2-installing-hugo&#34; class=&#34;relative group&#34;&gt;Part 2: Installing Hugo &lt;/h2&gt;
+&lt;h3 id=&#34;intro&#34; class=&#34;relative group&#34;&gt;Intro &lt;/h3&gt;
+&lt;p&gt;Alright, so you’re excited about creating your new website and you’re excited to give Hugo a try. Fair enough! Let’s jump right into it!&lt;/p&gt;
+&lt;p&gt;A couple things to note, though, before we get started. If you are looking for the simplest and quickest way to get Hugo up and running, look no further than &lt;a href=&#34;https://gohugo.io/getting-started/quick-start/&#34;&gt;Hugo’s own docs&lt;/a&gt;. They are fairly easy to read, and are great if you’re just looking to get into it as quickly as possible. For me, quick start guide only got me so far, left me with a lot of questions, and didn’t actually work. My goal here is flesh out some of those questions, as well as provides answers for some of the issues I ran into, just in case someone else does.&lt;/p&gt;
+&lt;p&gt;It’s also worth noting that while I work on Windows, macOS, and Linux, I’ve only used Hugo on Linux, so that’s what you’ll see here. If you’ve got another OS, things shouldn’t be too different (depending on what you’ve got installed), and Google should be able to get you to where you need to go.&lt;/p&gt;
+&lt;h3 id=&#34;installation&#34; class=&#34;relative group&#34;&gt;Installation &lt;/h3&gt;
+&lt;p&gt;Installation with Hugo is (mostly) a breeze. Following the instructions on their quick start guide seems to work pretty well, with one caviat that I found-more on that later.&lt;/p&gt;
+&lt;h4 id=&#34;the-terminal&#34; class=&#34;relative group&#34;&gt;The terminal &lt;/h4&gt;
+&lt;p&gt;To start off, open your terminal/console of choice. I use the built-in terminal that comes with Ubuntu, my Linux flavor of choice. Using the built-in terminal on macOS should work just as well, though I believe you need Homebrew installed. Windows users will want to follow the steps mentioned &lt;a href=&#34;https://gohugo.io/getting-started/installing/#windows&#34;&gt;here&lt;/a&gt;. Once you’re in your console, make sure that you’re not in the wrong folder by typing:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;~$ cd
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now, on Linux all you have to do is type:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;~$ sudo apt-get install hugo
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This should do it for Ubuntu/Debian users. Go ahead and follow the instructions in their docs if you’re using a different operating system.&lt;/p&gt;
+&lt;p&gt;Once complete, go ahead and type: &lt;code&gt;hugo version&lt;/code&gt; to double check that the installation worked. It should show something like this:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;hugo-version.png&#34;&gt;
+
+
+
+  
+  
     
-    <item>
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/hugo-version_hu48a712322d0e0822b48cbc4a8024b06b_79508_660x0_resize_box_3.png&#34;
+        alt=&#34;hugo version return&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1530&#34; height=&#34;414&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;h4 id=&#34;the-version-problem&#34; class=&#34;relative group&#34;&gt;The version problem &lt;/h4&gt;
+&lt;p&gt;One of the issues I ran into with Hugo was with installation. Or rather, it was with installing a theme. That in itself is an easy enough task, but if you look at a theme &lt;a href=&#34;https://themes.gohugo.io/&#34;&gt;here&lt;/a&gt;, you’ll see that on the left-hand side, it shows a minimum Hugo version. This is the minimum version of Hugo that you need installed in order to use that particular theme.&lt;/p&gt;
+&lt;p&gt;That’s all well and good, but installing Hugo by following the instructions in their docs should install the latest stable version, so that any theme can be used, right? Wrong. When I installed Hugo using the apt-get command, it installed version 0.16, or something like that. This only allowed me to use a small handful of themes, and there is no way to sort them by minimum version support.&lt;/p&gt;
+&lt;p&gt;After some digging, I found that you can manually install the latest and greatest Hugo version by using the appropriate link from &lt;a href=&#34;https://github.com/gohugoio/hugo/releases&#34;&gt;this page&lt;/a&gt;. This is pretty typical for installing stored on GitHub, but as someone who is fairly new to all of this, it was a bit confusing and frustrating.&lt;/p&gt;
+&lt;p&gt;To do this (again, on Ubuntu Linux), simply right-click the appropriate link, in my case the one that ends with Linux_64bit.deb, and put the following in a fresh console:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;~$ sudo wget https://github.com/gohugoio/hugo/releases/download/v0.37.1/hugo_0.37.1_Linux-64bit.deb
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Obviously replace that long url with the one you just copied. By the way, if you’re like me, you’re probably wondering how to paste something into a terminal. Well, usually it’s ctrl+shift+v. Now that we’ve downloaded the newest release of Hugo, let’s unpack it using the following:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;~$ sudo dpkg -i hugo*.deb
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now, running &lt;code&gt;hugo version&lt;/code&gt; should return the version number that you just installed.&lt;/p&gt;
+&lt;p&gt;If you’re still not seeing the right version of Hugo, I recommend turning to the good people of the internet to help solve the issue, but if you’re on Linux, and you followed all the above steps, you shouldn’t really have any issues.&lt;/p&gt;
+&lt;h3 id=&#34;creating-your-site&#34; class=&#34;relative group&#34;&gt;Creating your site &lt;/h3&gt;
+&lt;p&gt;Now it’s time to create your site. With Hugo, this is very, very easy. It actually only takes a single command. But before we do that, let’s make sure you’re putting that site where you want it!&lt;/p&gt;
+&lt;h4 id=&#34;folder-structure&#34; class=&#34;relative group&#34;&gt;Folder structure &lt;/h4&gt;
+&lt;p&gt;Create a folder where you want the site to be either in a finder/explorer window, or in your console. Either way, you’ll need to navigate to that folder in your console, so I find it’s easier to just &lt;code&gt;mkdir&lt;/code&gt; there. If you’re new to the console and aren’t sure how to navigate, &lt;a href=&#34;https://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything&#34;&gt;here’s a decent resource to get you started&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Keep in mind that when you create your site, it will create it within a folder with the name of… well, whatever you name your site. So, if you’re making a blog site and you want it to be within your Documents/sites folder, just stay in the sites folder. No need to create one called blog.&lt;/p&gt;
+&lt;p&gt;Once you’re inside the folder you want to store the site in, we’ll use the following command:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo new site blog
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Instead of &lt;em&gt;blog&lt;/em&gt;, use whatever name you want to identify your site. This will create a new folder with all of the necessary files. So, if we type &lt;code&gt;ls&lt;/code&gt; you should see your new site folder listed.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;ls-blog.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/ls-blog_hubd110636a864c9629ab3a64d61d45509_54724_660x0_resize_box_3.png&#34;
+        alt=&#34;showing list of files/folders in a terminal window&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;906&#34; height=&#34;414&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;That’s it.&lt;/p&gt;
+&lt;h3 id=&#34;picking--installing-a-theme&#34; class=&#34;relative group&#34;&gt;Picking &amp;amp; installing a theme &lt;/h3&gt;
+&lt;p&gt;For most themes, to install, you’re really just going to clone a GitHub repo into your themes folder. So, first things first, &lt;code&gt;cd&lt;/code&gt; into your site folder. In my case that would be&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;cd blog
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now, go to the &lt;a href=&#34;https://themes.gohugo.io/&#34;&gt;hugo themes site&lt;/a&gt;, and pick one. Remember how I made a big deal about how &lt;code&gt;apt-get install hugo&lt;/code&gt; didn’t install the latest version? That’s because most of these themes will require a much later version of Hugo than what it initially installed.&lt;/p&gt;
+&lt;p&gt;Anyways, pick a theme-I really like Kiss for a super simple blog-and click on the Download button.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;theme-download.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/theme-download_hu35a31ae7195eb8cbb06411fbc266d4de_162878_660x0_resize_box_3.png&#34;
+        alt=&#34;where to download a Hugo theme&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1424&#34; height=&#34;751&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;You’ll want to look for the big green “Clone or Download” button on the themes GitHub page. Click that, and then copy the URL.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;github-copy.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/github-copy_hucadb5ac272d554edd625c85589c5f71e_102862_660x0_resize_box_3.png&#34;
+        alt=&#34;download github button&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1422&#34; height=&#34;750&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Now go back to your console.&lt;/p&gt;
+&lt;p&gt;First, we need to initialize Git in your site folder. It’s pretty simple, just &lt;code&gt;git init&lt;/code&gt;. If you don’t have Git installed, &lt;a href=&#34;https://git-scm.com/&#34;&gt;go ahead and install it first&lt;/a&gt;. Then, we want to tell Git to clone and download the theme files into the appropriate folder. By telling it to put the theme in &lt;code&gt;themes/kiss&lt;/code&gt; it will automatically create the folder for me.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;git submodule add https://github.com/ribice/kiss.git themes/kiss
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Let it do its thing. It should look something like this.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;theme-install.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog-2/theme-install_hu83381b53dfd7e57609e20dd0e57e92f7_176984_660x0_resize_box_3.png&#34;
+        alt=&#34;installing a Hugo theme&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;2054&#34; height=&#34;594&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;h4 id=&#34;setting-the-theme&#34; class=&#34;relative group&#34;&gt;Setting the theme &lt;/h4&gt;
+&lt;p&gt;Once that’s done, you’ve pretty much installed a theme. You’ll need to tell your site to use the theme, especially if you have multiple themes installed (which you can totally do). The first thing you’ll want to do is add the theme to your config.toml file. This is where a lot of basic information for your site will go. Being a .toml file, it’s a sort of database for Hugo to pull information from when it’s building your site later on. Once you’ve downloaded and decided on a theme, go ahead and add it to your config.toml file: &lt;code&gt;theme = &amp;quot;themeName&amp;quot;&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;If you’ve installed multiple themes, and you want to try some different ones, you can use &lt;code&gt;-t&lt;/code&gt; to tell Hugo which theme to use when building your site. In a bit, we’ll go over how to view your site on Hugo’s built-in local server, which is a great way to view and try different themes locally.&lt;/p&gt;
+&lt;h3 id=&#34;adding-some-content&#34; class=&#34;relative group&#34;&gt;Adding some content &lt;/h3&gt;
+&lt;p&gt;Right now, you’ve got a site with a theme, but nothing else. Let’s make a new blog post to test out how the site looks.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo new posts/test.md
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This tells Hugo to create a new post called test.md. .md files are Markdown files. Markdown is a great way to quickly and easily write content for the web. It has it’s own, simple, syntax, and then Hugo will spit that out at HTML in your site files. It’s worth &lt;a href=&#34;https://daringfireball.net/projects/markdown/syntax&#34;&gt;learning a bit of Markdown&lt;/a&gt; to make writing your posts easy (and honestly quite fun).&lt;/p&gt;
+&lt;p&gt;Go ahead and open your new Markdown file in your favorite text editor. It will be in the posts folder within your site folder. The first thing you’ll see is a bit of metadata that Hugo automatically added to the top of the file. For now, let’s just leave that as-is.&lt;/p&gt;
+&lt;p&gt;Go ahead and add some text underneath that metadata-after the second set of dashes-and then save the file.&lt;/p&gt;
+&lt;p&gt;Congrats! You just added some content to your site!&lt;/p&gt;
+&lt;h3 id=&#34;viewing-the-site-locally-using-the-hugo-server&#34; class=&#34;relative group&#34;&gt;Viewing the site locally using the Hugo server &lt;/h3&gt;
+&lt;p&gt;Head back over to your console, and make sure that you’re in your site folder. If you’ve done everything the way I’ve described, you should already be there, but it never hurts to make sure. Whenever you’re working on your site, and you want to view it in the broswer locally, you’ll use the Hugo server. This is the built-in local server that comes with Hugo, and it makes it super easy to build and view your site with one simple command.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo server
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;That’s it.&lt;/p&gt;
+&lt;p&gt;Now you can go to &lt;a href=&#34;http://localhost:1313/&#34;&gt;http://localhost:1313/&lt;/a&gt; to view your site. However, if you left the metadata on your test.md file alone, you’re probably not seeing that post. That’s because Hugo creates a new post as a draft by default, and running the server normally will ignore drafts. To see your drafts as well, all you have to do is add &lt;code&gt;-D&lt;/code&gt; after the server command. First, cancel the current instance of the server using ctrl+c. Then:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo server -D
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now you should be able to refresh the site and see your post! It will likely say “:Draft” after it, letting you know that it’s a draft.&lt;/p&gt;
+&lt;p&gt;To view your site with different themes, simply do like this:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;hugo server -t themeName
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Fun fact: Hugo server has an auto-refresh feature, so if you make a change to your posts while it’s running, your changes will appear as soon as you save the file. No need to refresh! It’s pretty great, but I have had instances when I needed to refresh the page a few times to see a bigger styling change or the like.&lt;/p&gt;
+&lt;h3 id=&#34;go-have-fun&#34; class=&#34;relative group&#34;&gt;Go Have Fun! &lt;/h3&gt;
+&lt;p&gt;From here, go ahead and play around! If you want to do something specific with the site, &lt;a href=&#34;https://gohugo.io/documentation/&#34;&gt;Hugo’s own docs&lt;/a&gt; are a great resource, but there are plenty of people out there who know what they’re doing, and more than willing to help.&lt;/p&gt;
+&lt;h3 id=&#34;hosting-your-hugo-site-online&#34; class=&#34;relative group&#34;&gt;Hosting Your Hugo Site Online &lt;/h3&gt;
+&lt;p&gt;Simply run the &lt;code&gt;hugo&lt;/code&gt; command within in your site folder to build the site. This will create a folder called &lt;em&gt;public&lt;/em&gt;, which contains all the normal site files in .html, .css, etc.&lt;/p&gt;
+&lt;p&gt;There are various ways to host a Hugo site. I personally host mine on &lt;a href=&#34;https://pages.github.com/&#34;&gt;GitHub Pages&lt;/a&gt;. I found &lt;a href=&#34;https://github.com/whipperstacker/blog/blob/master/content/post/deploying-a-hugo-site-to-github-pages.md&#34;&gt;this guide&lt;/a&gt; to be extremely helpful for getting that working (along with a lot of trial and error). You could upload files via ftp. Whatever you feel comfortable with.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;I hope that you’re finding as much joy in building with Hugo as I have. It’s allowed me to quickly, easily, and enjoyably build static websites, even on a busy schedule. I can’t wait to build something else!&lt;/p&gt;
+</description>
+    </item><item>
       <title>Spinning Up a Hugo Blog - Part 1</title>
       <link>https://chrismcolvin.com/posts/hugo-blog/</link>
       <pubDate>Tue, 17 Apr 2018 00:00:00 +0000</pubDate>
       
       <guid>https://chrismcolvin.com/posts/hugo-blog/</guid>
-      <description>Or, How I Made This Blog I’ve thought about creating a blog for a while now, but was always hesitant.</description>
-    </item>
+      <description>&lt;h2 id=&#34;or-how-i-made-this-blog&#34; class=&#34;relative group&#34;&gt;Or, How I Made This Blog &lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;hugo-blog-1.jpg&#34;&gt;
+
+
+
+  
+  
     
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog/hugo-blog-1_huebbfad1edfa8e198fe68a27ac6a615ca_59407_660x0_resize_q75_box.jpg&#34;
+        alt=&#34;A computer screen with HTML code on it&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1280&#34; height=&#34;720&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I’ve thought about creating a blog for a while now, but was always hesitant. For one reason or another, I just didn’t feel like I &lt;em&gt;should&lt;/em&gt;. This was of course silly, especially given the number of articles out there that make it clear, the best way to start a blog is to &lt;strong&gt;start one&lt;/strong&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;choosing-a-tech-stack&#34; class=&#34;relative group&#34;&gt;Choosing a tech stack &lt;/h3&gt;
+&lt;p&gt;One of the main reasons I never started one was because I wanted to make a blog site that was custom, easy to use, and fast. In the past, any sites I’ve made have been made completely static using good ‘ol HTML &amp;amp; CSS. Somewhat recently, however, I had to get used to the idea of using WordPress for my new job. Not only did I discover that WordPress isn’t as terrible as I always imagined, it can be kind of fun! But that didn’t change my mind about using it for a blog-it’s just too heavy for something so simple.&lt;/p&gt;
+&lt;p&gt;For a while I thought my only options were to manually create, organize, and style my pages, or to use some sort of templating tool. A blog didn’t seem like it was worth the work of doing everything manually, and I was too lacking in web dev finesse to want to mess with template systems or the like.&lt;/p&gt;
+&lt;h3 id=&#34;learning-about-static-site-generators&#34; class=&#34;relative group&#34;&gt;Learning about static site generators &lt;/h3&gt;
+&lt;p&gt;I’ve been listening to &lt;a href=&#34;http://shoptalkshow.com/&#34;&gt;The Shop Talk Show&lt;/a&gt; for a while now, and there was one episode where &lt;a href=&#34;https://daverupert.com/&#34;&gt;Dave Rupert&lt;/a&gt; was talking about this thing that could make static websites by just running a few commands in a console. This was well before I had spent much time in a console, but that sounded cool! It also sounded like exactly what I’d want to use for a simple blog. (Only) a couple of years later, and I decided to give it a try.&lt;/p&gt;
+&lt;p&gt;If you are a listener of that wonderful podcast, or you’ve spent more than a few months in the web dev community, you can probably guess what I’m talking about. It is, of course, &lt;a href=&#34;https://jekyllrb.com/&#34;&gt;Jekyll&lt;/a&gt;. If you didn’t know that, or don’t know much about it, Jekyll is what is called a static site generator. Basically, a static site generator is a program that uses a database to take a bunch of random (well, not really) files and smash them together into a fully functional website. Jekyll is likely the most well known and loved static site generator out there today.&lt;/p&gt;
+&lt;p&gt;However, even Jekyll turned out to be more complicated than what I wanted. Jekyll is very, very cool, and is surprisingly good at scaling to different needs. And while there are certainly easier ways of getting a site up and running &lt;em&gt;with&lt;/em&gt; Jekyll, I’ve found myself more and more enjoying my time in the console, and wanted to be able to do things quickly and easily there, without having to spend hours learning, installing dependencies, troubleshooting, etc.&lt;/p&gt;
+&lt;h3 id=&#34;finding-hugo&#34; class=&#34;relative group&#34;&gt;Finding Hugo &lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;hugo-logo.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/hugo-blog/hugo-logo_hu6dbd920096b854ed3b15bd1cc331c072_31984_660x0_resize_box_3.png&#34;
+        alt=&#34;Hugo Logo&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1200&#34; height=&#34;314&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;After a bit of searching around, I came across &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt;. Hugo is also a static site generator, but it’s a bit… lighter. After a bit of research this seemed like the perfect option for me and my new blog. It’s extremely easy to install, run, and works quite well with &lt;a href=&#34;https://pages.github.com/&#34;&gt;Github Pages&lt;/a&gt;, which is what I wanted to use to host my blog. Getting the blog live on Pages was far and away more difficult than building a site with Hugo, and you really only to set it up once to get things working. Now, all I really need to do is write a post using beautiful &lt;a href=&#34;https://daringfireball.net/projects/markdown/&#34;&gt;Markdown&lt;/a&gt;, and push to Github. That’s. It.&lt;/p&gt;
+&lt;p&gt;So, here we are, Hugo + Github Pages (and a custom domain) and I’ve got my ideal blogging solution that will allow me to expand a bit here and there as I go, without having to really worry about much else.&lt;/p&gt;
+&lt;h2 id=&#34;part-2&#34; class=&#34;relative group&#34;&gt;Part 2 &lt;/h2&gt;
+&lt;p&gt;Join me in &lt;a href=&#34;https://chrismcolvin.com/posts/hugo-blog-2&#34;&gt;Part 2&lt;/a&gt; to see how to install and get started with Hugo.&lt;/p&gt;
+</description>
+    </item>
   </channel>
 </rss>

@@ -5,15 +5,226 @@
     <link>https://chrismcolvin.com/tags/privacy/</link>
     <description>Recent content in privacy on Chris Colvin &lt;/&gt; Developer &amp; Photographer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Mon, 03 Mar 2025 18:20:51 -0500</lastBuildDate><atom:link href="https://chrismcolvin.com/tags/privacy/index.xml" rel="self" type="application/rss+xml" />
-    <item>
+    <lastBuildDate>Mon, 03 Mar 2025 18:20:51 -0500</lastBuildDate><atom:link href="https://chrismcolvin.com/tags/privacy/index.xml" rel="self" type="application/rss+xml" /><item>
       <title>A Normie&#39;s Guide to Online Privacy</title>
       <link>https://chrismcolvin.com/posts/a-normies-guide-to-online-privacy/</link>
       <pubDate>Mon, 03 Mar 2025 18:20:51 -0500</pubDate>
       
       <guid>https://chrismcolvin.com/posts/a-normies-guide-to-online-privacy/</guid>
-      <description>If you&amp;rsquo;ve been on the internet much lately, you&amp;rsquo;ve probably noticed a growing distaste with big tech, corporate-run social media platforms, the huge amount of data they collect about you, and what they do with it.</description>
-    </item>
+      <description>&lt;p&gt;
+
+
+
+  
+  
     
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/a-normies-guide-to-online-privacy/featured-image_huef5fe68008dd87938329a2d7382c1ca5_5242702_660x0_resize_q75_box.jpg&#34;
+        alt=&#34;a foggy scene of a lake with one tree stump sticking out&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;5995&#34; height=&#34;2569&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/p&gt;
+&lt;p&gt;If you&amp;rsquo;ve been on the internet much lately, you&amp;rsquo;ve probably noticed a growing distaste with &lt;a href=&#34;https://techxplore.com/news/2024-03-apple-eu-complaint-digital.html&#34;&gt;big tech&lt;/a&gt;, &lt;a href=&#34;https://www.techrepublic.com/article/facebook-data-privacy-scandal-a-cheat-sheet/&#34;&gt;corporate-run social&lt;/a&gt; &lt;a href=&#34;https://www.aol.com/why-reddit-users-turned-against-205806539.html&#34;&gt;media platforms&lt;/a&gt;, the &lt;a href=&#34;https://www.privacyjournal.net/big-tech-data-collection/#data-big-five-tech-companies-know-about-you&#34;&gt;huge amount of data they collect about you&lt;/a&gt;, and what they do with it. Know that, if that description fits you, you&amp;rsquo;re not alone. And if not&amp;hellip; Well, just know that there are plenty of reasons to dislike &lt;a href=&#34;https://www.theverge.com/2023/6/26/23773914/ai-large-language-models-data-scraping-generation-remaking-web&#34;&gt;the current trajectory of the internet&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;However, taking control of your data from these platforms can be a daunting task that can quickly lead you down a rabbit hole of suggestions that all but require a background in cybersecurity to implement and maintain. Turns out, not everyone has the background knowledge, time, or interest to take complete control of every part of every system of your life that &lt;em&gt;might&lt;/em&gt; connect to the internet. As someone who has started down that rabbit hole and decided that there&amp;rsquo;s just too much you &lt;em&gt;could&lt;/em&gt; do, I want to provide a guide for people who want to improve their privacy and security without losing their sanity. For those that &lt;em&gt;would&lt;/em&gt; prefer to do a deep dive, I recommend checking out &lt;a href=&#34;https://www.privacyguides.org/&#34;&gt;Privacy Guides&lt;/a&gt;. It&amp;rsquo;s not perfect, but I find it to be a well-organized and helpful resource.&lt;/p&gt;
+&lt;p&gt;Now, I&amp;rsquo;m not going to get into the &lt;a href=&#34;https://spreadprivacy.com/three-reasons-why-the-nothing-to-hide-argument-is-flawed/&#34;&gt;whys of most of this&lt;/a&gt;, there&amp;rsquo;s just too much there, but I&amp;rsquo;m guessing if you are looking to start on this journey you already have a grasp on the whys (at least as they pertain to you). Nor am I going to get into the idea of &amp;ldquo;&lt;a href=&#34;https://en.wikipedia.org/wiki/Threat_model&#34;&gt;threat modeling&lt;/a&gt;,&amp;rdquo; something that I found too tedious for my own uses. However, if you want to learn more, &lt;a href=&#34;https://youtu.be/DHZRhboZhfI&#34;&gt;this video&lt;/a&gt; by Techlore on YouTube is very informative while remaining approachable.&lt;/p&gt;
+&lt;p&gt;With all of these steps I recommend taking one of two approaches:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;The Slow Approach&lt;/strong&gt; - Taking small bites at a time, seeing how that works for you, adjusting, and then moving on to another bite. The goal is to make meaningful changes without sacrificing your ability to do what you want to do.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Riskier Approach&lt;/strong&gt; - Taking a couple of big bites, and then spitting out what you can&amp;rsquo;t chew. I will say that I originally took this approach, and it did leave me with stress and anxiety around technology, leading to an &amp;ldquo;all-or-nothing&amp;rdquo; mindset that I needed to work through. It did, however, mean that I was able to make a good number of bigger changes in a short amount of time, and probably ended up doing more than I would have otherwise.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Whichever route you choose to go, always remember that things are going to keep changing, &lt;em&gt;and&lt;/em&gt; that sometimes it&amp;rsquo;s not worth fighting something you really need or even really want. You&amp;rsquo;re not going to find perfection and stay there forever. You&amp;rsquo;re just not. So, don&amp;rsquo;t get so invested in any of these steps that feeling like you need to change things again adds stress. I still use Google products and services, I still watch YouTube, I still use Windows and Amazon and &lt;a href=&#34;https://chrismcolvin.com/posts/social-media-fragmentation/&#34;&gt;Instagram&lt;/a&gt;&amp;hellip; I just use them more mindfully.&lt;/p&gt;
+&lt;p&gt;With that out of the way, let&amp;rsquo;s dive into our first step.&lt;/p&gt;
+&lt;h2 id=&#34;step-1-wrangle-your-passwords&#34; class=&#34;relative group&#34;&gt;Step 1. Wrangle Your Passwords &lt;/h2&gt;
+&lt;div style=&#34;width:100%;height:0;padding-bottom:57%;position:relative;&#34;&gt;&lt;iframe src=&#34;https://giphy.com/embed/MeOlWcfkXVS7nqDkow&#34; width=&#34;100%&#34; height=&#34;100%&#34; style=&#34;position:absolute&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/password-MeOlWcfkXVS7nqDkow&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This is the most important step you can take. Admittedly, this step has more to do with security than it does privacy, but the two are quite intertwined. If you only do one thing on this list, do this one.&lt;/p&gt;
+&lt;h3 id=&#34;consider-ditching-your-browsers-password-manager&#34; class=&#34;relative group&#34;&gt;Consider Ditching Your Browser&amp;rsquo;s Password Manager &lt;/h3&gt;
+&lt;p&gt;Please consider discontinuing use of your browser&amp;rsquo;s built-in password manager (if you haven&amp;rsquo;t already). They were bolted on as a way to streamline the user experience and get people to tie themselves to their browser of choice. This was popularized by Google Chrome and later adopted by other browsers, as well. And while they have all made great strides, over the years, to make them more useful and more secure, they fall short when compared to a good standalone password manager.&lt;/p&gt;
+&lt;p&gt;Of course, if you were using just one password everywhere or writing them down on paper, then&amp;hellip; Please stop. Even a browser&amp;rsquo;s built-in manager would be a huge step up for you.&lt;/p&gt;
+&lt;p&gt;There are several good standalone password managers, but I recommend &lt;a href=&#34;https://bitwarden.com/&#34;&gt;Bitwarden&lt;/a&gt;. It offers a feature-rich free tier and has the benefit of being open source. Bitwarden has browser extensions and apps for basically any browser and platform, making it easy to retrieve and use your passwords just about anywhere. Cool!&lt;/p&gt;
+&lt;p&gt;Once you have exported/imported your passwords into your new password manager, be sure to delete them anywhere else they are stored. This will ensure that they aren&amp;rsquo;t floating around in a less-than-secure or rarely-checked account somewhere and also make it easier to manage them, in one place, moving forward.&lt;/p&gt;
+&lt;h3 id=&#34;setting-and-remembering-a-master-password&#34; class=&#34;relative group&#34;&gt;Setting and Remembering a Master Password &lt;/h3&gt;
+&lt;p&gt;When setting up your Bitwarden (or other password manager) account, you will need to set a master password. This is the password you&amp;rsquo;ll use to unlock your account to access your passwords moving forward. Be sure to set this to something very secure and memorize it. You can use Bitwarden&amp;rsquo;s own &lt;a href=&#34;https://bitwarden.com/password-generator/&#34;&gt;secure password generator&lt;/a&gt; to make something really secure.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;bitwarden-generator.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/a-normies-guide-to-online-privacy/bitwarden-generator_hu4491fb0ee449e16b2471d74ac41da7a4_175965_660x0_resize_box_3.png&#34;
+        alt=&#34;a screenshot of the Bitwarden password generator&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1722&#34; height=&#34;1213&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Then test it using something &lt;a href=&#34;https://www.passwordmonster.com/&#34;&gt;like this&lt;/a&gt; to ensure it&amp;rsquo;s passing muster.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;passwordmonster-tester.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/a-normies-guide-to-online-privacy/passwordmonster-tester_hu61a50ce88e842c444452675f39bcd5d8_146786_660x0_resize_box_3.png&#34;
+        alt=&#34;a screenshot of the passwordmonster password tester with a passing password inserted&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1722&#34; height=&#34;1213&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Now, a secure master password will probably be difficult to remember! So, just in case you ever forget, I recommend writing it down. I know I know, I just said &lt;em&gt;not&lt;/em&gt; to write them down! But, we&amp;rsquo;re going to write down just this one, on a small piece of paper, and then we&amp;rsquo;re going to hide it somewhere where no one is likely to go looking. I mean somewhere even you might forget. Then, we&amp;rsquo;re going to set a password hint, not for your actual password, but for where to find the piece of paper. No, seriously, write yourself a little scavenger hunt!&lt;/p&gt;
+&lt;p&gt;Here&amp;rsquo;s an example. Let&amp;rsquo;s say you generate and use the secure password: ZvW2UuLXK7ahvP. You memorize it, write it down on a little slip of paper, fold it up, and hide it by taping it to the bottom of your high school soccer trophy, which is on the shelf, on the other side of the house. Then, rather than making the password hint something to help you remember ZvW2UuLXK7ahvP, you make it something to remember where you hid the paper, like: &amp;ldquo;State champs at kicking butts!&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;Now, you have a very secure master password that you&amp;rsquo;ve memorized, but can find again if you forget. However, if someone else wanted to get into your account they&amp;rsquo;d need to gain access to your email, get the password hint sent to them, guess that the hint is referring to some physical location and not the password itself, guess the correct location and gain access to that location, and then find the piece of paper with your password on it. By then, you&amp;rsquo;d surely have seen the password hint email come through and could reset your password, making the original one you wrote down useless, or called the cops on the person invading your space!&lt;/p&gt;
+&lt;p&gt;Of course, this is just my suggestion, but if you think another way of doing things is better, go for it. The main things here are:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Using a strong password, that&amp;rsquo;s&amp;hellip;&lt;/li&gt;
+&lt;li&gt;Hard to find, and&amp;hellip;&lt;/li&gt;
+&lt;li&gt;Being notified if someone&amp;rsquo;s trying to get in so you can take action.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Now that you&amp;rsquo;ve secured your passwords, it&amp;rsquo;s time to&amp;hellip;&lt;/p&gt;
+&lt;h3 id=&#34;make-them-better&#34; class=&#34;relative group&#34;&gt;Make Them Better &lt;/h3&gt;
+&lt;p&gt;This is the least fun part of this step. We need to make your existing passwords better.&lt;/p&gt;
+&lt;p&gt;Most of us used bad password hygiene at some point or another. This means it&amp;rsquo;s very likely that, even if you have great password hygiene now, you have accounts out there using weak passwords, the same passwords, or both (yikes!). Both Chrome and Firefox&amp;rsquo;s password managers have tools to help you spot and secure these accounts, as does the Premium version of Bitwarden (just $10/yr for individuals at the time of writing this). Find those compromised, weak, or reused passwords and change them. While you&amp;rsquo;re at it, check if those accounts offer updated security features like 2FA and set those up.&lt;/p&gt;
+&lt;p&gt;Depending on how many passwords you have saved, this could take a long time. I&amp;rsquo;m still going through all of mine, but it&amp;rsquo;s an important step and worth the tedious process.&lt;/p&gt;
+&lt;h3 id=&#34;clean-up-your-accounts&#34; class=&#34;relative group&#34;&gt;Clean Up Your Accounts &lt;/h3&gt;
+&lt;p&gt;Last, but not least, while you&amp;rsquo;re going through and updating all your passwords, it&amp;rsquo;s worth consider if there are any accounts you have that can be closed/deleted. The easiest way to not get compromised through an account is to not have one!&lt;/p&gt;
+&lt;p&gt;After that, we can move onto step two!&lt;/p&gt;
+&lt;h2 id=&#34;step-2-browsers--search-engines&#34; class=&#34;relative group&#34;&gt;Step 2. Browsers &amp;amp; Search Engines &lt;/h2&gt;
+&lt;div style=&#34;width:100%;height:0;padding-bottom:56%;position:relative;&#34;&gt;&lt;iframe src=&#34;https://giphy.com/embed/WoLhFt0i6AtUFasPyC&#34; width=&#34;100%&#34; height=&#34;100%&#34; style=&#34;position:absolute&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/pbskids-arthur-searching-buster-WoLhFt0i6AtUFasPyC&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;For a lot of us, I&amp;rsquo;d be willing to bet that one of the, if not &lt;em&gt;the&lt;/em&gt;, first things we do when we turn on our computers are 1. open a browser, and 2. type something into a search engine. For the majority of users in the last decade or so, that&amp;rsquo;s meant Google Chrome and Google, and I think most of us know how poor those are for privacy. Let&amp;rsquo;s see what we can do about that!&lt;/p&gt;
+&lt;h3 id=&#34;browsers--browser-settings&#34; class=&#34;relative group&#34;&gt;Browsers &amp;amp; Browser Settings &lt;/h3&gt;
+&lt;p&gt;I am not here to tell you to use a specific browser(s). I&amp;rsquo;m not even here to tell you to &lt;em&gt;avoid&lt;/em&gt; any specific browser(s). But, what I am going to do is encourage you to consider the following:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Who makes your browser?&lt;/li&gt;
+&lt;li&gt;How do they benefit from you using their browser?&lt;/li&gt;
+&lt;li&gt;Do you feel comfortable with that?&lt;/li&gt;
+&lt;li&gt;If not, maybe look into alternatives.&lt;/li&gt;
+&lt;li&gt;Regardless of the browser you choose, look through each and every one of its settings and make changes where you can to improve your privacy.&lt;/li&gt;
+&lt;li&gt;Use an adblocker. I recommend U-Block Origin or U-Block Lite (depending on what your browser supports). This not only blocks ads, but also most trackers.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;That&amp;rsquo;s it! Even in Chrome, you have options. Use them!&lt;/p&gt;
+&lt;p&gt;Now, I will suggest a few browsers to look into here, in no particular order:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.mozilla.org/en-US/firefox/&#34;&gt;Firefox&lt;/a&gt; + &lt;a href=&#34;https://ublockorigin.com/&#34;&gt;U-Block Origin&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Use &lt;a href=&#34;https://librewolf.net/&#34;&gt;LibreWolf&lt;/a&gt; for less Mozilla in your browser&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://brave.com/&#34;&gt;Brave&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://vivaldi.com/&#34;&gt;Vivaldi&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;search-engines--their-settings&#34; class=&#34;relative group&#34;&gt;Search Engines &amp;amp; Their Settings &lt;/h3&gt;
+&lt;p&gt;Google is almost absolutely the search engine you either use now, or have used in the past. It&amp;rsquo;s the gold standard in terms of results (&lt;a href=&#34;https://theweek.com/tech/why-google-search-results-have-gotten-worse&#34;&gt;though, that&amp;rsquo;s sorta changing&lt;/a&gt;), but it&amp;rsquo;s the bottom of the barrel for privacy. Less creepy options include: &lt;a href=&#34;https://duckduckgo.com/&#34;&gt;Duckduckgo&lt;/a&gt;, &lt;a href=&#34;https://search.brave.com/&#34;&gt;Brave Search&lt;/a&gt;, and &lt;a href=&#34;https://www.ecosia.org/&#34;&gt;Ecosia&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;But, if you (like me) have decided getting the information you&amp;rsquo;re looking for in the quickest way possible is worth a little privacy trade off, that doesn&amp;rsquo;t mean you&amp;rsquo;re completely powerless! Let&amp;rsquo;s look at what you can change to make Google a little less creepy.&lt;/p&gt;
+&lt;h2 id=&#34;step-3-google---start-from-scratch&#34; class=&#34;relative group&#34;&gt;Step 3. Google -&amp;gt; Start From Scratch &lt;/h2&gt;
+&lt;p&gt;If you use &lt;em&gt;any&lt;/em&gt; Google software, I recommend parring your privacy settings down to the minimum, and then sprinkling things back in as needed. To do this:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Go to Google&lt;/li&gt;
+&lt;li&gt;Click your profile image in the top right&lt;/li&gt;
+&lt;li&gt;Click &amp;lsquo;Manage your Google Account&amp;rsquo;&lt;/li&gt;
+&lt;li&gt;Click &amp;lsquo;Data &amp;amp; privacy&amp;rsquo;&lt;/li&gt;
+&lt;li&gt;Go through History settings, Personalized ads, and Search personalization, and turn it all off&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;a href=&#34;google-account-settings.png&#34;&gt;
+
+
+
+  
+  
+    
+  
+  
+    &lt;figure&gt;
+      &lt;img
+        class=&#34;my-0 rounded-md&#34;
+        src=&#34;https://chrismcolvin.com/posts/a-normies-guide-to-online-privacy/google-account-settings_hu9e69387fb29863a63d151f6bcfa5c1cf_135557_660x0_resize_box_3.png&#34;
+        alt=&#34;a screenshot of a Google account Data &amp;amp;amp; privacy management page with some settings turned &amp;amp;lsquo;Off&amp;amp;rsquo; or &amp;amp;lsquo;Paused.&amp;amp;rsquo;&#34;
+        loading=&#34;lazy&#34;
+        width=&#34;1215&#34; height=&#34;817&#34;
+      /&gt;
+      
+    &lt;/figure&gt;
+  
+
+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This will basically tell Google not to keep a paper trail of your activity, and not to use anything it does learn about you to serve you targeted ads. This is a really simple step that makes a big difference.&lt;/p&gt;
+&lt;p&gt;One thing I &lt;em&gt;do&lt;/em&gt; turn back on is my YouTube history. I watch a lot of YouTube and there&amp;rsquo;s nothing I hate more than being recommended a video I&amp;rsquo;ve already watched.&lt;/p&gt;
+&lt;h3 id=&#34;alternatives&#34; class=&#34;relative group&#34;&gt;Alternatives &lt;/h3&gt;
+&lt;p&gt;Now, I personally don&amp;rsquo;t actively avoid Google products, but I do look at alternatives from time to time. For example, I don&amp;rsquo;t &lt;em&gt;always&lt;/em&gt; use my Gmail for everything. I also a &lt;a href=&#34;https://proton.me/mail&#34;&gt;Proton account&lt;/a&gt; and private email through my personal domain. I don&amp;rsquo;t &lt;em&gt;always&lt;/em&gt; use Google Maps over Apple Maps. I don&amp;rsquo;t &lt;em&gt;always&lt;/em&gt; use Google&amp;rsquo;s apps, like Keep or Photos. Alternatives are out there, and I think it&amp;rsquo;s worth looking at them from time to time, if only just to see what other&amp;rsquo;s are offering.&lt;/p&gt;
+&lt;h2 id=&#34;step-4-social-media&#34; class=&#34;relative group&#34;&gt;Step 4. Social Media &lt;/h2&gt;
+&lt;div style=&#34;width:100%;height:0;padding-bottom:100%;position:relative;&#34;&gt;&lt;iframe src=&#34;https://giphy.com/embed/MuOGhW5GtDazUSJcL3&#34; width=&#34;100%&#34; height=&#34;100%&#34; style=&#34;position:absolute&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/iphone-scroll-keep-scrolling-MuOGhW5GtDazUSJcL3&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Social media is hard to avoid these days. It&amp;rsquo;s how we connect with others online, how we share and consume media, and how we keep up with current events. But, social media is a &lt;em&gt;very&lt;/em&gt; powerful tool for marketers and &lt;a href=&#34;https://en.wikipedia.org/wiki/Data_broker&#34;&gt;data brokers&lt;/a&gt;, and the amount they can know about you from your social media usage is&amp;hellip; Scary.&lt;/p&gt;
+&lt;h3 id=&#34;check-your-settings-and-more-than-once&#34; class=&#34;relative group&#34;&gt;Check Your Settings, and More Than Once &lt;/h3&gt;
+&lt;p&gt;It&amp;rsquo;s really hard to just drop social media altogether in the name of online privacy! Thankfully, most platforms will give you some control over what data they can collect and what they do with it. For example, &lt;a href=&#34;https://help.instagram.com/2885653514995517/?helpref=uf_share&#34;&gt;in Instagram you can&lt;/a&gt;&amp;hellip;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Adjust what information is used to show you ads&lt;/li&gt;
+&lt;li&gt;How your information is shared with Instagram&amp;rsquo;s partners&lt;/li&gt;
+&lt;li&gt;Whether the ads you see are targeted to you based on your data.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A baseline of privacy would be nice, but it&amp;rsquo;s important to know that these settings exist and how to change them. Each platform will be a little different, but should allow a similar level of control.&lt;/p&gt;
+&lt;h3 id=&#34;be-selective&#34; class=&#34;relative group&#34;&gt;Be Selective &lt;/h3&gt;
+&lt;p&gt;However, while adjusting those settings is a good step, if you want to go a step further, consider which social media platforms you&amp;rsquo;re on and how they approach privacy.&lt;/p&gt;
+&lt;p&gt;For example, Instagram is probably the largest image-sharing platform, but they collect a huge amount of data about you, claim ownership of everything you upload, and use your data to advertise to you across the web. &lt;a href=&#34;https://pixelfed.org/&#34;&gt;Pixelfed&lt;/a&gt;, in contrast, is a newer platform that is ad-free and privacy-first by design, but lacks the large user base and feature set of Instagram.&lt;/p&gt;
+&lt;p&gt;Alternatives like Pixelfed exist for any of the major social media platforms you probably use, and they&amp;rsquo;re worth checking out if you want something a little less&amp;hellip; Creepy.&lt;/p&gt;
+&lt;h2 id=&#34;step-5-operating-systems--their-settings&#34; class=&#34;relative group&#34;&gt;Step 5. Operating Systems &amp;amp; Their Settings &lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://edu.gcfglobal.org/en/computerbasics/understanding-operating-systems/1/&#34;&gt;Operating systems&lt;/a&gt;, the underlying software that allows you to use the programs and apps you use every day, can also be a privacy &lt;em&gt;nightmare&lt;/em&gt;. Sadly, many of the new &amp;ldquo;features&amp;rdquo; in operating systems are, in large part, data-collecting tools, and should be treated as such.&lt;/p&gt;
+&lt;p&gt;Let&amp;rsquo;s look at each of the major OSs in this regard.&lt;/p&gt;
+&lt;h3 id=&#34;macos&#34; class=&#34;relative group&#34;&gt;macOS &lt;/h3&gt;
+&lt;p&gt;Apple loves to tout their priority on privacy, but it&amp;rsquo;s important to remember two things when it comes to Apple:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;They &lt;a href=&#34;https://www.bloomberg.com/news/articles/2024-05-01/google-s-payments-to-apple-reached-20-billion-in-2022-cue-says&#34;&gt;receive $20 Billion (probably more, now) per year from Google&lt;/a&gt; to be the default search engine in their software. So even if they&amp;rsquo;re not collecting your data, they&amp;rsquo;re profiting off of giving it to someone else.&lt;/li&gt;
+&lt;li&gt;Apple has their own ad network, &lt;a href=&#34;https://www.exchangewire.com/blog/2022/11/24/breaking-down-apple-potential-30-billion-ad-ecosystem/&#34;&gt;which is estimated to be worth billions&lt;/a&gt;, and surely uses your data to target ads to you.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;If you run macOS, it&amp;rsquo;s worth going through its settings and adjusting things as desired to reign in some of your data-sharing.&lt;/p&gt;
+&lt;p&gt;Either way, it&amp;rsquo;s surely not as bad as the next guy.&lt;/p&gt;
+&lt;h3 id=&#34;windows&#34; class=&#34;relative group&#34;&gt;Windows &lt;/h3&gt;
+&lt;p&gt;Ah Windows&amp;hellip; Currently my desktop OS of choice, though, not entirely by choice. For those of us who primarily use their desktops for gaming, content creation, and media consumption there&amp;rsquo;s just not a perfect alternative. Between &lt;a href=&#34;https://areweanticheatyet.com/&#34;&gt;anti-cheat software&lt;/a&gt;, &lt;a href=&#34;https://en.wikipedia.org/wiki/Digital_rights_management&#34;&gt;DRM&lt;/a&gt;, and &lt;a href=&#34;https://helpx.adobe.com/lightroom-cc/system-requirements.html&#34;&gt;proprietary software&lt;/a&gt;, Windows is the most flexible of the three major systems. Unfortunately, &lt;a href=&#34;https://windowsreport.com/windows-11-user-data/&#34;&gt;Windows is easily the worst desktop operating system for privacy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Still, there are plenty of settings you can adjust to help mitigate the lots-of-data-sharing defaults. Primarily, I&amp;rsquo;d recommend the following:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Don&amp;rsquo;t use Copilot. It can be disabled and even uninstalled, as far as I know, but I haven&amp;rsquo;t gone through the trouble. I just never click on it.&lt;/li&gt;
+&lt;li&gt;In Settings, navigate to Privacy &amp;amp; security, and go through each section, turning off as many of these &amp;ldquo;features&amp;rdquo; as you feel comfortable.&lt;/li&gt;
+&lt;li&gt;In Settings, under Accounts -&amp;gt; Sign-in options, set up a local account and then remove your Microsoft account (if not needed).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Of course, there&amp;rsquo;s a lot more you can do, but the above steps provide a baseline to feel a little less like big brother is watching.&lt;/p&gt;
+&lt;p&gt;However, neither macOS or Windows can come close to the privacy provided by our next option.&lt;/p&gt;
+&lt;h3 id=&#34;linux&#34; class=&#34;relative group&#34;&gt;Linux &lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.gnu.org/gnu/linux-and-gnu.en.html&#34;&gt;GNU/Linux&lt;/a&gt;  can be intimidating, but if you are serious about privacy, this is the OS for you. That said, it&amp;rsquo;s a whole deep-dive/rabbit-hole that I don&amp;rsquo;t really want to get into in this post. Just know that most distributions of Linux collect no data by default, or give you easy options to turn any data collection off. The downside is that there is a learning curve and most of your current software probably doesn&amp;rsquo;t run on it.&lt;/p&gt;
+&lt;p&gt;If you do want to give Linux a try, I recommend &lt;a href=&#34;https://www.lenovo.com/us/en/glossary/what-is-dual-boot/&#34;&gt;dual-booting&lt;/a&gt; to start, which will give you the option to go back to Windows at any time, and using a user-friendly distribution like &lt;a href=&#34;https://pop.system76.com/&#34;&gt;Pop!_OS&lt;/a&gt; or &lt;a href=&#34;https://linuxmint.com/&#34;&gt;Mint&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;phones--tablets&#34; class=&#34;relative group&#34;&gt;Phones &amp;amp; Tablets &lt;/h3&gt;
+&lt;p&gt;Much like desktop operating systems, mobile operating systems also collect a ton of data about you. Far more than your desktop, in fact. Your phone probably knows most of your online activity, what you listen to, where you&amp;rsquo;ve been, and more.&lt;/p&gt;
+&lt;p&gt;Regardless of whether you use Apple products or Android, the main thing you&amp;rsquo;ll want to do here (apart from everything mentioned under Social Media above) is stop app tracking. There are a few ways to mitigate this, but &lt;a href=&#34;https://tuta.com/blog/app-tracking&#34;&gt;this article&lt;/a&gt; does a better job than I could do here: &lt;a href=&#34;https://tuta.com/blog/app-tracking&#34;&gt;https://tuta.com/blog/app-tracking&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Apart from that, many apps will have their own privacy settings in the app&amp;rsquo;s settings. Also, check your phone&amp;rsquo;s settings from time to time (especially after major updates) and delete apps you don&amp;rsquo;t use. Without moving to a &lt;a href=&#34;https://itsfoss.com/android-distributions-roms/&#34;&gt;de-Googled OS&lt;/a&gt; or the like, there&amp;rsquo;s only so much you can do, here.&lt;/p&gt;
+&lt;h2 id=&#34;step-7-add-sprinkles&#34; class=&#34;relative group&#34;&gt;Step 7. Add Sprinkles &lt;/h2&gt;
+&lt;p&gt;Those are the basics, the baseline to make your digital wold a little more private and secure. From here, you probably either feel overwhelmed or are ready for more! If you are ready for more, don&amp;rsquo;t jump in too far too quickly, burnout is real and it&amp;rsquo;s better to do a little, consistently, than do a lot and give up after a short while.&lt;/p&gt;
+&lt;p&gt;Things like using a VPN, learning about DNS, setting up &lt;a href=&#34;https://pi-hole.net/&#34;&gt;Pi-holes&lt;/a&gt;, switching email providers, etc&amp;hellip; It can all get overwhelming quickly. Do a little bit at a time and see what works/doesn&amp;rsquo;t work for you. It&amp;rsquo;s not perfect, but &lt;a href=&#34;https://www.privacyguides.org/en/&#34;&gt;Privacy Guides&lt;/a&gt; can be a great resource for someone looking to really tighten up their online privacy.&lt;/p&gt;
+&lt;p&gt;And have fun with it!&lt;/p&gt;
+&lt;div style=&#34;width:100%;height:0;padding-bottom:43%;position:relative;&#34;&gt;&lt;iframe src=&#34;https://giphy.com/embed/3oeSAz6FqXCKuNFX6o&#34; width=&#34;100%&#34; height=&#34;100%&#34; style=&#34;position:absolute&#34; frameBorder=&#34;0&#34; class=&#34;giphy-embed&#34; allowFullScreen&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=&#34;https://giphy.com/gifs/starwars-star-wars-return-of-the-jedi-3oeSAz6FqXCKuNFX6o&#34;&gt;via GIPHY&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

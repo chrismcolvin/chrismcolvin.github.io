@@ -5,15 +5,34 @@
     <link>https://chrismcolvin.com/tags/css/</link>
     <description>Recent content in css on Chris Colvin &lt;/&gt; Developer &amp; Photographer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Wed, 21 Sep 2022 17:56:08 -0400</lastBuildDate><atom:link href="https://chrismcolvin.com/tags/css/index.xml" rel="self" type="application/rss+xml" />
-    <item>
+    <lastBuildDate>Wed, 21 Sep 2022 17:56:08 -0400</lastBuildDate><atom:link href="https://chrismcolvin.com/tags/css/index.xml" rel="self" type="application/rss+xml" /><item>
       <title>5 Things I’ve Learned About FlexBox</title>
       <link>https://chrismcolvin.com/posts/flexbox/</link>
       <pubDate>Wed, 21 Sep 2022 17:56:08 -0400</pubDate>
       
       <guid>https://chrismcolvin.com/posts/flexbox/</guid>
-      <description>At this point, I think we’ve all—those of us in the web development or web design world, at least—heard of a little thing called FlexBox.</description>
+      <description>&lt;p&gt;At this point, I think we’ve all—those of us in the web development or web design world, at least—heard of a little thing called &lt;a href=&#34;https://www.w3schools.com/csS/css3_flexbox.asp&#34;&gt;FlexBox&lt;/a&gt;. If you’ve been hiding under a rock, however, FlexBox is a new(ish) way to create layouts in CSS.&lt;/p&gt;
+&lt;p&gt;Today I’m going to share some things I’ve learned about FlexBox since it has become usable in all mainstream and evergreen browsers.&lt;/p&gt;
+&lt;h2 id=&#34;1-flexbox-isnt-a-one-stop-fix&#34; class=&#34;relative group&#34;&gt;1. FlexBox isn’t a one stop fix &lt;/h2&gt;
+&lt;p&gt;Need some columns? Use FlexBox. Need to center something? Use FlexBox. Need to make two columns the same height? Use FlexBox. Truly, FlexBox can be used for so many things today that used to require sloppy CSS or even JavaScript.&lt;/p&gt;
+&lt;p&gt;But that doesn’t mean that you can use it for everything, or that it solves every problem. Even with the high level of awesome that FlexBox is, it just won’t always do what you need to do.&lt;/p&gt;
+&lt;p&gt;Just be prepared to use other tools if needed. Grid can be very useful and, yes, I even still use floats sometimes!&lt;/p&gt;
+&lt;h2 id=&#34;2-you-can-use-flexbox-and-grid-together&#34; class=&#34;relative group&#34;&gt;2. You can use FlexBox and Grid together &lt;/h2&gt;
+&lt;p&gt;FlexBox and Grid are not the same thing. They share a few similarities and can often be used to accomplish the same goals, but there are occasions where you may want to use both. And you should feel just fine doing so!&lt;/p&gt;
+&lt;p&gt;They are both great tools, so use whichever one serves your specific needs best, even if that’s both at the same time.&lt;/p&gt;
+&lt;h2 id=&#34;3-still-use-autoprefixer&#34; class=&#34;relative group&#34;&gt;3. (Still) use AutoPrefixer &lt;/h2&gt;
+&lt;p&gt;FlexBox (and Grid) has great support in evergreen browsers. So great that at this point, &lt;a href=&#34;https://caniuse.com/flexbox&#34;&gt;there’s really no point in &lt;em&gt;not&lt;/em&gt; using it&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;But that doesn’t mean you shouldn’t use prefixes. I’d still recommend them for FlexBox, and running your code through an AutoPrefixer is pretty simple. Chances are you’ll catch some other styles that needed it anyways.&lt;/p&gt;
+&lt;h2 id=&#34;4-youll-still-need-to-do-some-maths&#34; class=&#34;relative group&#34;&gt;4. You’ll still need to do some maths &lt;/h2&gt;
+&lt;p&gt;Want five columns in that row? Cool! FlexBox can do that! Want each column to be a specific width? Awesome! FlexBox can do that! Want gaps between those columns! Cool… But let’s not get too… Oh, you want to get crazy with the margins and paddings and…&lt;/p&gt;
+&lt;p&gt;Okay, so in a perfect project you’ll be able to plan things out in a way where no math is going to be necessary on your end. But let’s be honest, most projects aren’t perfect. Or, if you’re like me, you’re frequently working on sites you didn’t develop or sites that were built before FlexBox was viable.&lt;/p&gt;
+&lt;p&gt;In these cases, you may still have to pull out the old calculator.&lt;/p&gt;
+&lt;h2 id=&#34;5-you-dont-have-to-use-it&#34; class=&#34;relative group&#34;&gt;5. You don’t &lt;em&gt;have&lt;/em&gt; to use it! &lt;/h2&gt;
+&lt;p&gt;Most developers today would say that you’re insane &lt;em&gt;not&lt;/em&gt; to use FlexBox, and I’ll admit that I’m one of them! But I also don’t &lt;em&gt;really&lt;/em&gt; care if you don’t. As a WordPress Developer, I’ve seen a &lt;em&gt;vast&lt;/em&gt; array of styling techniques and, despite the popularity of newer techniques, the old ones usually still work.&lt;/p&gt;
+&lt;h2 id=&#34;conclusion&#34; class=&#34;relative group&#34;&gt;Conclusion &lt;/h2&gt;
+&lt;p&gt;In the end, FlexBox is just another tool in the shed. How, when, and why you use it don’t &lt;em&gt;really&lt;/em&gt; matter if the end product is there. Just be mindful of what your needs actually are and to ensure that your code is readable and easy to maintain. The rest is icing on the cake.&lt;/p&gt;
+&lt;p&gt;Besides, who doesn’t love doing some layouts in tables once in a while (just kidding).&lt;/p&gt;
+</description>
     </item>
-    
   </channel>
 </rss>
