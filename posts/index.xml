@@ -12,13 +12,15 @@
       
       <guid>https://chrismcolvin.com/posts/bunker-interpretive-center-12-6-26/</guid>
       <description>&lt;p&gt;No clever titles for this one. No story, no life updates, no complaints&amp;hellip; Just heavy rain and the woods.&lt;/p&gt;
-&lt;video src=&#34;clip-1.mp4&#34;
+&lt;div class=&#34;video-placeholder&#34;&gt;
+  &lt;video src=&#34;clip-1.mp4&#34;
        autoplay muted loop playsinline
        poster=&#34;clip-1_poster.jpg&#34;
        aria-hidden=&#34;true&#34;
        tabindex=&#34;-1&#34;
        style=&#34;pointer-events: none;&#34;&gt;
-&lt;/video&gt;
+  &lt;/video&gt;  
+&lt;/div&gt;
 
   
 
