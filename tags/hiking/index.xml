@@ -11,16 +11,14 @@
       <pubDate>Tue, 08 Dec 2026 18:00:00 -0500</pubDate>
       
       <guid>https://chrismcolvin.com/posts/bunker-interpretive-center-12-6-26/</guid>
-      <description>&lt;p&gt;No clever titles for this one. No story, no life updates, no complaints, just… Heavy rain and the woods.&lt;/p&gt;
-&lt;div class=&#34;yt-clean-wrapper&#34;&gt;
-  &lt;iframe
-    src=&#34;https://youtube.com/embed/nIn0UlkP95g?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=nIn0UlkP95g&amp;controls=0&amp;modestbranding=1&amp;rel=0&#34;
-    title=&#34;YouTube video player&#34;
-    frameborder=&#34;0&#34;
-    allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture&#34;
-    allowfullscreen&gt;
-  &lt;/iframe&gt;
-&lt;/div&gt;
+      <description>&lt;p&gt;No clever titles for this one. No story, no life updates, no complaints&amp;hellip; Just heavy rain and the woods.&lt;/p&gt;
+&lt;video src=&#34;clip-1.mp4&#34;
+       autoplay muted loop playsinline
+       poster=&#34;clip-1_poster.jpg&#34;
+       aria-hidden=&#34;true&#34;
+       tabindex=&#34;-1&#34;
+       style=&#34;pointer-events: none;&#34;&gt;
+&lt;/video&gt;
 
   
 
@@ -211,15 +209,6 @@
      
 &lt;/div&gt;
 
-&lt;div class=&#34;yt-clean-wrapper&#34;&gt;
-  &lt;iframe
-    src=&#34;https://youtube.com/embed/TtpQGUXeK4E?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=TtpQGUXeK4E&amp;controls=0&amp;modestbranding=1&amp;rel=0&#34;
-    title=&#34;YouTube video player&#34;
-    frameborder=&#34;0&#34;
-    allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture&#34;
-    allowfullscreen&gt;
-  &lt;/iframe&gt;
-&lt;/div&gt;
 </description>
     </item><item>
       <title>A Short Hike at Crahen Valley Park</title>
